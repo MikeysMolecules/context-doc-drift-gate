@@ -1,0 +1,29 @@
+{
+  "name": "context-doc-drift-gate",
+  "version": "0.1.0",
+  "description": "Offline CLI, local stdio MCP server, and static demo that checks saved Context.dev map and scrape snapshots for llms.txt drift, conflicting limits, stale code snippets, hidden or injected instructions, and navigation bloat.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "context-doc-drift-gate": "./bin/context-doc-drift-gate.mjs",
+    "context-doc-drift-gate-mcp": "./bin/context-doc-drift-gate-mcp.mjs"
+  },
+  "exports": {
+    ".": "./src/engine.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "fixtures",
+    "demo",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": ["context-dev", "documentation", "llms-txt", "drift", "prompt-injection", "mcp"]
+}

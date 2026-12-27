@@ -1,0 +1,1041 @@
+{
+ "map": {
+  "success": true,
+  "domain": "docs.context.dev",
+  "urls": [
+   {
+    "url": "https://docs.context.dev/account/api-keys"
+   },
+   {
+    "url": "https://docs.context.dev/account/billing"
+   },
+   {
+    "url": "https://docs.context.dev/account/credits"
+   },
+   {
+    "url": "https://docs.context.dev/account/single-sign-on"
+   },
+   {
+    "url": "https://docs.context.dev/account/team"
+   },
+   {
+    "url": "https://docs.context.dev/agent-quickstart"
+   },
+   {
+    "url": "https://docs.context.dev/answers/answer-shape"
+   },
+   {
+    "url": "https://docs.context.dev/answers/overview"
+   },
+   {
+    "url": "https://docs.context.dev/answers/sources-and-deadlines"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/access-policies/create"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/access-policies/delete"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/access-policies/list"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/access-policies/retrieve"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/access-policies/update"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/batches/cancel"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/batches/clear-storage"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/batches/delete"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/batches/list"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/batches/results"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/batches/retrieve"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/batches/set-storage"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/batches/submit"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/batches/webhooks/cancelled"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/batches/webhooks/completed"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/batches/webhooks/failed"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/brand-intelligence/brand"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/brand-intelligence/search"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/browser-profiles/list"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/company/search"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/feedback/submit"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/logs/list"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/logs/retrieve"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/monitors/account-changes"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/monitors/account-runs"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/monitors/change"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/monitors/changes"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/monitors/create"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/monitors/credit-usage"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/monitors/delete"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/monitors/limits"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/monitors/list"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/monitors/retrieve"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/monitors/retrieve-run"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/monitors/rotate-webhook-secret"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/monitors/run"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/monitors/runs"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/monitors/update"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/monitors/webhook-payload"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/monitors/webhook-run-completed"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/news/search"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/people/enrich"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/people/search"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/scholar/search"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/usage/history"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/usage/retrieve"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/utility/parse"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/utility/prefetch"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/web-extraction/answers"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/web-scraping/crawl"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/web-scraping/map"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/web-scraping/scrape"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/web-scraping/search"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/webhooks/attempts"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/webhooks/list"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/webhooks/retrieve"
+   },
+   {
+    "url": "https://docs.context.dev/api-reference/webhooks/retry"
+   },
+   {
+    "url": "https://docs.context.dev/authentication"
+   },
+   {
+    "url": "https://docs.context.dev/batches/limits-and-errors"
+   },
+   {
+    "url": "https://docs.context.dev/batches/overview"
+   },
+   {
+    "url": "https://docs.context.dev/batches/results"
+   },
+   {
+    "url": "https://docs.context.dev/batches/submit"
+   },
+   {
+    "url": "https://docs.context.dev/bot"
+   },
+   {
+    "url": "https://docs.context.dev/brand/logo-link"
+   },
+   {
+    "url": "https://docs.context.dev/brand/lookup-by-domain"
+   },
+   {
+    "url": "https://docs.context.dev/brand/lookup-by-email"
+   },
+   {
+    "url": "https://docs.context.dev/brand/lookup-by-name"
+   },
+   {
+    "url": "https://docs.context.dev/brand/lookup-by-ticker"
+   },
+   {
+    "url": "https://docs.context.dev/brand/lookup-by-transaction"
+   },
+   {
+    "url": "https://docs.context.dev/brand/lookup-by-url"
+   },
+   {
+    "url": "https://docs.context.dev/brand/overview"
+   },
+   {
+    "url": "https://docs.context.dev/brand/prefetching"
+   },
+   {
+    "url": "https://docs.context.dev/brand/search"
+   },
+   {
+    "url": "https://docs.context.dev/brand/speed-and-language"
+   },
+   {
+    "url": "https://docs.context.dev/brand/styleguide"
+   },
+   {
+    "url": "https://docs.context.dev/changelog"
+   },
+   {
+    "url": "https://docs.context.dev/classification/eic"
+   },
+   {
+    "url": "https://docs.context.dev/companies/search"
+   },
+   {
+    "url": "https://docs.context.dev/crawl/async"
+   },
+   {
+    "url": "https://docs.context.dev/crawl/overview"
+   },
+   {
+    "url": "https://docs.context.dev/crawl/page-content"
+   },
+   {
+    "url": "https://docs.context.dev/crawl/page-metadata"
+   },
+   {
+    "url": "https://docs.context.dev/crawl/scope"
+   },
+   {
+    "url": "https://docs.context.dev/default-search-scrape"
+   },
+   {
+    "url": "https://docs.context.dev/install-cli"
+   },
+   {
+    "url": "https://docs.context.dev/install-mcp"
+   },
+   {
+    "url": "https://docs.context.dev/install-skill"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/amazon-q"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/amp"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/anchor-browser"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/anthropic"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/antigravity"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/aspnet-core"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/astro"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/autogen"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/aws-lambda"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/bun"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/camel"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/chatgpt-plugin"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/cherry-studio"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/claude-code"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/claude-connector"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/cline"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/cloudflare-mcp-portals"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/cloudflare-workers"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/codex"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/composio"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/convex"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/crewai"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/crush"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/cursor-plugin"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/deno-deploy"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/django"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/dotnet"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/elevenlabs"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/elixir"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/eve"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/executor"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/express"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/factory-droid"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/fastapi"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/fastify"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/flask"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/gemini"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/gemini-cli"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/github-copilot"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/google-adk"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/goose"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/grok-build"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/hermes"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/hono"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/java"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/jetbrains"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/jev"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/kimi-code"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/kiro"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/langchain"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/langgraph"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/laravel"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/llamaindex"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/lm-studio"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/mastra"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/mcporter"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/neon"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/nestjs"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/neuron"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/nextjs"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/nuxt"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/openai"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/openclaw"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/opencode"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/openrouter"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/overview"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/pi"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/praison"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/qwen-code"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/rails"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/remix"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/replit"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/rovo-dev"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/rust"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/scalekit"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/smithery"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/spring-boot"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/supabase-edge-functions"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/sveltekit"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/swytchcode"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/vercel-ai-sdk"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/vercel-functions"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/visual-studio"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/vs-code"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/warp"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/windsurf"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/workbuddy"
+   },
+   {
+    "url": "https://docs.context.dev/integrations/zencoder"
+   },
+   {
+    "url": "https://docs.context.dev/introduction"
+   },
+   {
+    "url": "https://docs.context.dev/keyless"
+   },
+   {
+    "url": "https://docs.context.dev/map/filter-and-search"
+   },
+   {
+    "url": "https://docs.context.dev/map/overview"
+   },
+   {
+    "url": "https://docs.context.dev/monitors/limits-and-errors"
+   },
+   {
+    "url": "https://docs.context.dev/monitors/overview"
+   },
+   {
+    "url": "https://docs.context.dev/monitors/runs-and-changes"
+   },
+   {
+    "url": "https://docs.context.dev/monitors/schedules"
+   },
+   {
+    "url": "https://docs.context.dev/monitors/targets"
+   },
+   {
+    "url": "https://docs.context.dev/monitors/targets/extract"
+   },
+   {
+    "url": "https://docs.context.dev/monitors/targets/page"
+   },
+   {
+    "url": "https://docs.context.dev/monitors/targets/search"
+   },
+   {
+    "url": "https://docs.context.dev/monitors/targets/sitemap"
+   },
+   {
+    "url": "https://docs.context.dev/monitors/webhooks"
+   },
+   {
+    "url": "https://docs.context.dev/news/filter-and-sort"
+   },
+   {
+    "url": "https://docs.context.dev/news/overview"
+   },
+   {
+    "url": "https://docs.context.dev/news/paginate"
+   },
+   {
+    "url": "https://docs.context.dev/nocode/dify"
+   },
+   {
+    "url": "https://docs.context.dev/nocode/flowise"
+   },
+   {
+    "url": "https://docs.context.dev/nocode/langflow"
+   },
+   {
+    "url": "https://docs.context.dev/nocode/lovable"
+   },
+   {
+    "url": "https://docs.context.dev/nocode/make"
+   },
+   {
+    "url": "https://docs.context.dev/nocode/n8n"
+   },
+   {
+    "url": "https://docs.context.dev/nocode/pipedream"
+   },
+   {
+    "url": "https://docs.context.dev/nocode/spreadsheets"
+   },
+   {
+    "url": "https://docs.context.dev/nocode/tines"
+   },
+   {
+    "url": "https://docs.context.dev/nocode/zapier"
+   },
+   {
+    "url": "https://docs.context.dev/oauth-apps"
+   },
+   {
+    "url": "https://docs.context.dev/oauth-apps/connect"
+   },
+   {
+    "url": "https://docs.context.dev/oauth-apps/native-apps"
+   },
+   {
+    "url": "https://docs.context.dev/oauth-apps/reference"
+   },
+   {
+    "url": "https://docs.context.dev/oauth-apps/sign-in"
+   },
+   {
+    "url": "https://docs.context.dev/optimization/access-policies"
+   },
+   {
+    "url": "https://docs.context.dev/optimization/agent-feedback"
+   },
+   {
+    "url": "https://docs.context.dev/optimization/best-practices"
+   },
+   {
+    "url": "https://docs.context.dev/optimization/error-codes"
+   },
+   {
+    "url": "https://docs.context.dev/optimization/get-help"
+   },
+   {
+    "url": "https://docs.context.dev/optimization/rate-limits"
+   },
+   {
+    "url": "https://docs.context.dev/optimization/responsible-use"
+   },
+   {
+    "url": "https://docs.context.dev/optimization/timeouts"
+   },
+   {
+    "url": "https://docs.context.dev/optimization/troubleshooting"
+   },
+   {
+    "url": "https://docs.context.dev/optimization/trust"
+   },
+   {
+    "url": "https://docs.context.dev/optimization/usage-and-logs"
+   },
+   {
+    "url": "https://docs.context.dev/optimization/zero-data-retention"
+   },
+   {
+    "url": "https://docs.context.dev/parse/excel-and-csv"
+   },
+   {
+    "url": "https://docs.context.dev/parse/formats"
+   },
+   {
+    "url": "https://docs.context.dev/parse/overview"
+   },
+   {
+    "url": "https://docs.context.dev/parse/pdfs-and-ocr"
+   },
+   {
+    "url": "https://docs.context.dev/parse/powerpoint"
+   },
+   {
+    "url": "https://docs.context.dev/parse/word"
+   },
+   {
+    "url": "https://docs.context.dev/people/enrich"
+   },
+   {
+    "url": "https://docs.context.dev/people/search"
+   },
+   {
+    "url": "https://docs.context.dev/quickstart"
+   },
+   {
+    "url": "https://docs.context.dev/scholar/search"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/browser-actions"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/browser-profiles"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/bytes"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/changes"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/choose-extraction-method"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/content-filtering"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/cookie-banners-and-popups"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/freshness-and-caching"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/highlights"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/html"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/images"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/json"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/location-and-headers"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/markdown"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/network"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/overview"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/page-metadata"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/parse-fields"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/pdfs-and-documents"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/amazon-bestsellers"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/amazon-pricing"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/amazon-product"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/amazon-reviews"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/amazon-search"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/amazon-seller"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/app-store"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/app-store-reviews"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/emails"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/g2-reviews"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/google-maps"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/google-maps-reviews"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/google-play"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/google-play-reviews"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/instagram-feed"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/instagram-post"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/instagram-profile"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/links"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/phone-numbers"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/reddit-post"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/reddit-search"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/reddit-subreddit"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/reddit-user"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/tiktok-comments"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/tiktok-feed"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/tiktok-followers"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/tiktok-profile"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/tiktok-user-search"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/tiktok-video"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/tripadvisor-reviews"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/yelp-reviews"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/prebuilt-parsers/yelp-search"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/product"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/proxies"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/screenshot"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/timeouts-and-errors"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/waiting-and-rendering"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/waiting-for-content"
+   },
+   {
+    "url": "https://docs.context.dev/scrape/youtube"
+   },
+   {
+    "url": "https://docs.context.dev/sdks"
+   },
+   {
+    "url": "https://docs.context.dev/sdks/go"
+   },
+   {
+    "url": "https://docs.context.dev/sdks/php"
+   },
+   {
+    "url": "https://docs.context.dev/sdks/python"
+   },
+   {
+    "url": "https://docs.context.dev/sdks/ruby"
+   },
+   {
+    "url": "https://docs.context.dev/sdks/typescript"
+   },
+   {
+    "url": "https://docs.context.dev/search/developer-sources"
+   },
+   {
+    "url": "https://docs.context.dev/search/filters"
+   },
+   {
+    "url": "https://docs.context.dev/search/government-sources"
+   },
+   {
+    "url": "https://docs.context.dev/search/overview"
+   },
+   {
+    "url": "https://docs.context.dev/search/page-content"
+   },
+   {
+    "url": "https://docs.context.dev/search/swarms"
+   },
+   {
+    "url": "https://docs.context.dev/search/web"
+   },
+   {
+    "url": "https://docs.context.dev/security/export-logs"
+   },
+   {
+    "url": "https://docs.context.dev/security/overview"
+   },
+   {
+    "url": "https://docs.context.dev/security/redact-personal-data"
+   },
+   {
+    "url": "https://docs.context.dev/security/restrict-access"
+   },
+   {
+    "url": "https://docs.context.dev/url-shortcuts"
+   },
+   {
+    "url": "https://docs.context.dev/use-cases"
+   },
+   {
+    "url": "https://docs.context.dev/use-cases/branded-campaign-assets"
+   },
+   {
+    "url": "https://docs.context.dev/use-cases/branded-documents"
+   },
+   {
+    "url": "https://docs.context.dev/use-cases/build-rag-from-websites"
+   },
+   {
+    "url": "https://docs.context.dev/use-cases/company-directory-logos"
+   },
+   {
+    "url": "https://docs.context.dev/use-cases/competitor-research"
+   },
+   {
+    "url": "https://docs.context.dev/use-cases/custom-email-templates"
+   },
+   {
+    "url": "https://docs.context.dev/use-cases/faster-onboarding-flows"
+   },
+   {
+    "url": "https://docs.context.dev/use-cases/generate-branded-websites"
+   },
+   {
+    "url": "https://docs.context.dev/use-cases/lead-enrichment"
+   },
+   {
+    "url": "https://docs.context.dev/use-cases/live-web-context-for-agents"
+   },
+   {
+    "url": "https://docs.context.dev/use-cases/merchant-transaction-feeds"
+   },
+   {
+    "url": "https://docs.context.dev/use-cases/personalized-sales-demos"
+   },
+   {
+    "url": "https://docs.context.dev/use-cases/research-with-pdfs"
+   },
+   {
+    "url": "https://docs.context.dev/use-cases/structured-web-datasets"
+   },
+   {
+    "url": "https://docs.context.dev/use-cases/website-change-digests"
+   },
+   {
+    "url": "https://docs.context.dev/webhooks"
+   },
+   {
+    "url": "https://docs.context.dev/webhooks/events"
+   },
+   {
+    "url": "https://docs.context.dev/webhooks/testing"
+   }
+  ]
+ },
+ "llmsTxt": "# Context.dev\n\n> ## Agent Instructions\n> Context.dev can search the web and read public pages without an account. If the user asks to use Context.dev for a search or page read, use the installed CLI, or try `curl -sSL https://r.context.dev/https://example.com` for a page and `curl -sSL https://s.context.dev/how+to+read+a+sitemap` for search. Do not install software, change settings, or start signup unless the user requests or approves setup. A request to set up Context.dev means the CLI and an account, with one approval in the user's browser. Follow https://docs.context.dev/agent-quickstart.md until both are done, unless the user only wants the CLI. CLI sign-in is separate from application access: apps use CONTEXT_DEV_API_KEY. Never print, log, commit, or ask for a key in chat. The CLI is the default with a shell, not the only choice. Other ways to connect: the hosted MCP server at https://mcp.context.dev/mcp, the Claude and ChatGPT listings, the REST API and SDKs with an API key (https://www.context.dev/auth.md), keyless requests (https://docs.context.dev/keyless.md), and AgentID for an agent with its own AgentMail inbox. The agent quickstart covers each one.\n\n- [Context.dev documentation](https://docs.context.dev/introduction.md): Try `curl https://r.context.dev/https://example.com` or `curl https://s.context.dev/best+vector+databases` without an API key.\n- [Quickstart](https://docs.context.dev/quickstart.md): Get an API key, choose cURL or an SDK, and read a page as Markdown.\n- [Agent quickstart](https://docs.context.dev/agent-quickstart.md): Give your coding agent one prompt to install the Context.dev CLI, sign you up, and set up your project.\n- [Use Context.dev without an API key](https://docs.context.dev/keyless.md): Try basic web search and page reading over HTTPS, MCP, or an SDK without signing up.\n- [Read a page or search the web from a URL](https://docs.context.dev/url-shortcuts.md): Read a page or search the web with a single GET request.\n- [Authentication](https://docs.context.dev/authentication.md): Choose how your app, agent, or teammate signs in to Context.dev.\n- [SDKs](https://docs.context.dev/sdks.md): Install a server-side SDK and configure authentication, timeouts, and retries.\n- [JavaScript and TypeScript](https://docs.context.dev/sdks/typescript.md): Make a Scrape request, look up a brand, and configure timeouts and retries.\n- [Python](https://docs.context.dev/sdks/python.md): Make a Scrape request, look up a brand, and configure timeouts and retries.\n- [Ruby](https://docs.context.dev/sdks/ruby.md): Make a Scrape request, look up a brand, and configure timeouts and retries.\n- [Go](https://docs.context.dev/sdks/go.md): Make a Scrape request, look up a brand, and configure timeouts and retries.\n- [PHP](https://docs.context.dev/sdks/php.md): Make a Scrape request, look up a brand, and configure timeouts and retries.\n- [CLI](https://docs.context.dev/install-cli.md): Search the web, read pages, and get answers with citations from your terminal or coding agent.\n- [MCP server](https://docs.context.dev/install-mcp.md): Give your assistant tools for web scraping, live web search, and company data.\n- [Agent skill](https://docs.context.dev/install-skill.md): Give your coding agent instructions for choosing APIs and handling responses.\n- [Make Context your default search and scrape tool](https://docs.context.dev/default-search-scrape.md): Use Context.dev for web searches and page reads by default.\n- [Scrape Anything](https://docs.context.dev/scrape/overview.md): Get page content, images, structured data, and screenshots from one URL.\n- [Markdown](https://docs.context.dev/scrape/markdown.md): Convert page content into Markdown for search, reading, or model context.\n- [HTML](https://docs.context.dev/scrape/html.md): Return the page DOM after rendering and content filtering.\n- [Screenshot](https://docs.context.dev/scrape/screenshot.md): Capture a viewport, full page, element, or rectangle as an inline image.\n- [Images](https://docs.context.dev/scrape/images.md): Collect page image URLs and optionally add dimensions, classifications, and hosted files.\n- [Bytes](https://docs.context.dev/scrape/bytes.md): Download the original response body as base64 with its content type.\n- [Highlights](https://docs.context.dev/scrape/highlights.md): Return Markdown passages relevant to a question or topic.\n- [Content filtering](https://docs.context.dev/scrape/content-filtering.md): Keep the part of a page you need and remove menus, ads, and footers.\n- [Page metadata](https://docs.context.dev/scrape/page-metadata.md): Read titles, descriptions, social tags, headings, and structured data.\n- [Change detection](https://docs.context.dev/scrape/changes.md): Compare a page with a previous scrape and see which lines changed.\n- [YouTube transcription](https://docs.context.dev/scrape/youtube.md): Get video details and available transcripts as Markdown.\n- [Choose an extraction method](https://docs.context.dev/scrape/choose-extraction-method.md): Pick the right way to get structured data from a page.\n- [JSON extraction](https://docs.context.dev/scrape/json.md): Extract fields from a page with a JSON Schema.\n- [Product extraction](https://docs.context.dev/scrape/product.md): Get prices, images, availability, and variants from a product page.\n- [Network responses](https://docs.context.dev/scrape/network.md): Capture background responses such as prices, stock levels, or search results.\n- [Custom parser](https://docs.context.dev/scrape/parse-fields.md): Extract named fields from a page with CSS selectors.\n- [Pre-built parsers](https://docs.context.dev/scrape/prebuilt-parsers.md): Extract structured data from supported sites without writing CSS rules.\n- [Google Maps](https://docs.context.dev/scrape/prebuilt-parsers/google-maps.md): Get business records from a Google Maps search or place ID.\n- [Google Maps reviews](https://docs.context.dev/scrape/prebuilt-parsers/google-maps-reviews.md): Get up to 1,000 Google Maps reviews for a place, newest, oldest, most relevant, or by rating.\n- [Google Play](https://docs.context.dev/scrape/prebuilt-parsers/google-play.md): Get app details, ratings, downloads, and data safety from Google Play.\n- [Google Play reviews](https://docs.context.dev/scrape/prebuilt-parsers/google-play-reviews.md): Get up to 200 recent Google Play reviews for an app.\n- [App Store](https://docs.context.dev/scrape/prebuilt-parsers/app-store.md): Get app details, ratings, pricing, and screenshots from the App Store.\n- [App Store reviews](https://docs.context.dev/scrape/prebuilt-parsers/app-store-reviews.md): Get up to 500 recent App Store reviews for an app and storefront.\n- [Instagram profile](https://docs.context.dev/scrape/prebuilt-parsers/instagram-profile.md): Get an Instagram profile with its stats and latest posts.\n- [Instagram post](https://docs.context.dev/scrape/prebuilt-parsers/instagram-post.md): Get an Instagram post or reel with its stats, media, and top comments.\n- [Instagram feed](https://docs.context.dev/scrape/prebuilt-parsers/instagram-feed.md): Get the top Instagram posts for a hashtag or keyword, or the recent posts at a location.\n- [TikTok profile](https://docs.context.dev/scrape/prebuilt-parsers/tiktok-profile.md): Get a TikTok profile with its follower, like, and video counts.\n- [TikTok video](https://docs.context.dev/scrape/prebuilt-parsers/tiktok-video.md): Get a TikTok video or photo post with its stats, music, paid partnership, and a downloadable video URL.\n- [TikTok feed](https://docs.context.dev/scrape/prebuilt-parsers/tiktok-feed.md): List the videos of a TikTok profile or hashtag.\n- [TikTok comments](https://docs.context.dev/scrape/prebuilt-parsers/tiktok-comments.md): Get the first comments on a public TikTok video or photo post.\n- [TikTok followers and following](https://docs.context.dev/scrape/prebuilt-parsers/tiktok-followers.md): List the accounts that follow a TikTok profile, or that it follows.\n- [TikTok user search](https://docs.context.dev/scrape/prebuilt-parsers/tiktok-user-search.md): Find TikTok accounts that match a search query.\n- [Reddit post](https://docs.context.dev/scrape/prebuilt-parsers/reddit-post.md): Read a public Reddit post with its media and up to 1,000 comments as a nested tree.\n- [Reddit search](https://docs.context.dev/scrape/prebuilt-parsers/reddit-search.md): Read Reddit search results as posts, communities, or accounts, with up to 1,000 results per request.\n- [Reddit subreddit](https://docs.context.dev/scrape/prebuilt-parsers/reddit-subreddit.md): Read a subreddit's details, rules, and up to 1,000 posts from any of its tabs.\n- [Reddit user](https://docs.context.dev/scrape/prebuilt-parsers/reddit-user.md): Read a public Reddit profile with karma, trophies, moderated communities, and up to 1,000 posts and comments.\n- [G2 reviews](https://docs.context.dev/scrape/prebuilt-parsers/g2-reviews.md): Get the latest 25 G2 reviews for a product, newest first, optionally filtered by star rating.\n- [Yelp search](https://docs.context.dev/scrape/prebuilt-parsers/yelp-search.md): Find Yelp businesses in organic search order, with pagination.\n- [Yelp reviews](https://docs.context.dev/scrape/prebuilt-parsers/yelp-reviews.md): Read public Yelp business reviews, 20 per page, newest first.\n- [Tripadvisor reviews](https://docs.context.dev/scrape/prebuilt-parsers/tripadvisor-reviews.md): Read public Tripadvisor reviews of a hotel, restaurant, or attraction, 20 per page.\n- [Amazon search](https://docs.context.dev/scrape/prebuilt-parsers/amazon-search.md): Get ranked organic results and sponsored product ads from an Amazon search page.\n- [Amazon product](https://docs.context.dev/scrape/prebuilt-parsers/amazon-product.md): Read an Amazon product page: price, stock, rating, seller, delivery, and images.\n- [Amazon pricing](https://docs.context.dev/scrape/prebuilt-parsers/amazon-pricing.md): Read every seller offer for an Amazon product, Buy Box first.\n- [Amazon best sellers](https://docs.context.dev/scrape/prebuilt-parsers/amazon-bestsellers.md): Get the ranked products from an Amazon Best Sellers or New Releases category, 50 per page.\n- [Amazon seller](https://docs.context.dev/scrape/prebuilt-parsers/amazon-seller.md): Read an Amazon seller profile: ratings, star breakdowns, business details, and recent feedback.\n- [Amazon reviews](https://docs.context.dev/scrape/prebuilt-parsers/amazon-reviews.md): Read an Amazon product's rating, star distribution, and Amazon's AI review summary with aspects and review excerpts.\n- [Emails](https://docs.context.dev/scrape/prebuilt-parsers/emails.md): Extract and deduplicate contact email addresses from a page.\n- [Phone numbers](https://docs.context.dev/scrape/prebuilt-parsers/phone-numbers.md): Extract valid phone numbers and return deduplicated international numbers.\n- [Links](https://docs.context.dev/scrape/prebuilt-parsers/links.md): Extract absolute HTTP and HTTPS links with their text labels.\n- [PDFs](https://docs.context.dev/scrape/pdfs-and-documents.md): Read text, tables, and selected pages from a PDF.\n- [Word](https://docs.context.dev/parse/word.md): Turn DOCX and DOC files into Markdown with headings, lists, and tables.\n- [Excel and CSV](https://docs.context.dev/parse/excel-and-csv.md): Turn spreadsheets into Markdown tables, one for each sheet.\n- [PowerPoint](https://docs.context.dev/parse/powerpoint.md): Turn slides, tables, and speaker notes into Markdown.\n- [OCR and figures](https://docs.context.dev/parse/pdfs-and-ocr.md): Read text from scans and photos, and describe charts in words.\n- [Upload a file](https://docs.context.dev/parse/overview.md): Upload file bytes and convert them into Markdown or HTML.\n- [Supported formats](https://docs.context.dev/parse/formats.md): Choose file types and understand their Markdown output.\n- [Browser actions](https://docs.context.dev/scrape/browser-actions.md): Click, type, scroll, and wait before Scrape reads the page.\n- [Browser profiles](https://docs.context.dev/scrape/browser-profiles.md): Sign in once and reuse the saved session across requests.\n- [Browser rendering](https://docs.context.dev/scrape/waiting-and-rendering.md): Set the screen size and color scheme Scrape uses to load a page.\n- [Waiting for content](https://docs.context.dev/scrape/waiting-for-content.md): Wait for late-loading content before Scrape reads the page.\n- [Cookie banners and popups](https://docs.context.dev/scrape/cookie-banners-and-popups.md): Clear cookie banners, newsletter popups, and other overlays before capture.\n- [Location, headers, and proxies](https://docs.context.dev/scrape/location-and-headers.md): Load a page from another country, with your own headers, or through your own proxy.\n- [Proxies](https://docs.context.dev/scrape/proxies.md): Reach blocked or regional pages, and send requests through your own proxy.\n- [Freshness and caching](https://docs.context.dev/scrape/freshness-and-caching.md): Choose how recent a scraped page must be.\n- [Timeouts, limits, and errors](https://docs.context.dev/scrape/timeouts-and-errors.md): Handle deadlines, failed outputs, and response size limits.\n- [Search Everything](https://docs.context.dev/search/overview.md): Search the entire internet for web pages, news articles, research papers, 1 billion people, and 100 million companies.\n- [Search the web](https://docs.context.dev/search/web.md): Find web pages and narrow them by domain, language, or date.\n- [Indexes and filters](https://docs.context.dev/search/filters.md): Choose where to search and narrow the results with filters for that index.\n- [Highlights](https://docs.context.dev/search/page-content.md): Get the passages that match your query with each search result.\n- [Swarms](https://docs.context.dev/search/swarms.md): Send a team of agents after one big question. Give each agent fresh leads and share the cost of reading the web.\n- [Search people](https://docs.context.dev/people/search.md): Find people by describing their role, employer, location, skills, or experience.\n- [Enrich a person](https://docs.context.dev/people/enrich.md): Look up a person and check how closely the profile matches.\n- [Search companies](https://docs.context.dev/companies/search.md): Find companies by name, or by describing their industry, location, or size.\n- [Search news](https://docs.context.dev/news/overview.md): Find articles about a topic or company from publishers worldwide.\n- [Filter news](https://docs.context.dev/news/filter-and-sort.md): Narrow news results by publisher, country, language, type of coverage, or date.\n- [Paginate news](https://docs.context.dev/news/paginate.md): Use a cursor to get the next page of articles.\n- [Search research papers](https://docs.context.dev/scholar/search.md): Find papers by topic, or search within one paper by its ID.\n- [Search government sources](https://docs.context.dev/search/government-sources.md): Find laws, rules, and public records on official websites.\n- [Search developer sources](https://docs.context.dev/search/developer-sources.md): Find docs, issues, and working code for a coding agent.\n- [Answer](https://docs.context.dev/answers/overview.md): Research a question and receive structured JSON with source URLs.\n- [Answer shape](https://docs.context.dev/answers/answer-shape.md): Get answers as JSON with the fields your app needs.\n- [Sources and deadlines](https://docs.context.dev/answers/sources-and-deadlines.md): Limit research to specific pages and handle partial answers.\n- [Brand](https://docs.context.dev/brand/overview.md): Retrieve logos, colors, fonts, website styles, and company details using one identifier.\n- [Lookup by domain](https://docs.context.dev/brand/lookup-by-domain.md): Retrieve a profile for a known website domain.\n- [Lookup by name](https://docs.context.dev/brand/lookup-by-name.md): Resolve a company name to its website and profile.\n- [Lookup by email](https://docs.context.dev/brand/lookup-by-email.md): Resolve a work email’s domain to a company profile.\n- [Lookup by ticker](https://docs.context.dev/brand/lookup-by-ticker.md): Get the brand behind a stock ticker.\n- [Lookup by transaction](https://docs.context.dev/brand/lookup-by-transaction.md): Identify the merchant behind a bank or card transaction.\n- [Lookup by page URL](https://docs.context.dev/brand/lookup-by-url.md): Extract brand details and styles from one exact page.\n- [Speed, freshness, and language](https://docs.context.dev/brand/speed-and-language.md): Control how long a brand lookup takes, how recent it is, and which language it uses.\n- [Brand autocomplete](https://docs.context.dev/brand/search.md): Suggest up to 10 brands as someone types a name or domain.\n- [Styleguide](https://docs.context.dev/brand/styleguide.md): Read the colors, typography, spacing, fonts, and component styles of a brand’s website.\n- [Logo Link](https://docs.context.dev/brand/logo-link.md): Display a company logo by domain or stock ticker.\n- [Industry classification](https://docs.context.dev/classification/eic.md): Read industry and subindustry labels from a brand profile.\n- [Prefetch](https://docs.context.dev/brand/prefetching.md): Prepare brand data before a later request.\n- [Map](https://docs.context.dev/map/overview.md): Discover a site’s URLs and available page metadata.\n- [Filter and search](https://docs.context.dev/map/filter-and-search.md): Find the right pages on a site before you read them.\n- [Crawl](https://docs.context.dev/crawl/overview.md): Read a website’s pages as Markdown in one response.\n- [Scope and limits](https://docs.context.dev/crawl/scope.md): Bound a crawl by page count, path, depth, and time.\n- [Page content](https://docs.context.dev/crawl/page-content.md): Choose how each crawled page becomes Markdown.\n- [Page metadata](https://docs.context.dev/crawl/page-metadata.md): Check which pages succeeded, how many were visited, and what came from cache.\n- [Large crawls](https://docs.context.dev/crawl/async.md): Crawl a large site with any combination of Scrape outputs.\n- [Monitor](https://docs.context.dev/monitors/overview.md): Watch a page, sitemap, search, or dataset and receive changes by webhook or API.\n- [Monitor targets](https://docs.context.dev/monitors/targets.md): Choose what to watch and which changes to report.\n- [Page monitors](https://docs.context.dev/monitors/targets/page.md): Watch visible text on a page or in selected regions.\n- [Sitemap monitors](https://docs.context.dev/monitors/targets/sitemap.md): Find URLs added to or removed from a sitemap.\n- [Extract monitors](https://docs.context.dev/monitors/targets/extract.md): Track changes to specific facts across a site.\n- [Search monitors](https://docs.context.dev/monitors/targets/search.md): Track new results for a web query.\n- [Monitor schedules](https://docs.context.dev/monitors/schedules.md): Schedule checks, run one now, or pause and resume a monitor.\n- [Runs and changes](https://docs.context.dev/monitors/runs-and-changes.md): Inspect changes, failed checks, and skipped runs across your monitors.\n- [Monitor events and alerts](https://docs.context.dev/monitors/webhooks.md): Choose when to send alerts and how to retry failed deliveries.\n- [Limits and errors](https://docs.context.dev/monitors/limits-and-errors.md): Manage monitor allowances and handle state, validation, and access failures.\n- [Batch](https://docs.context.dev/batches/overview.md): Process up to 100,000 URLs or crawl a site in the background.\n- [Submit a batch](https://docs.context.dev/batches/submit.md): Choose outputs, deliver results to Amazon S3, and retry a submission safely.\n- [Status and results](https://docs.context.dev/batches/results.md): Track a batch, read JSON results, download compressed NDJSON files, or verify Amazon S3 delivery.\n- [Cancel, limits, and errors](https://docs.context.dev/batches/limits-and-errors.md): Cancel or delete a batch, check limits, and recover from errors.\n- [Production checklist](https://docs.context.dev/optimization/best-practices.md): Check credentials, deadlines, retries, and error handling before launch.\n- [Timeouts](https://docs.context.dev/optimization/timeouts.md): Set a deadline for the API and a timeout for your client.\n- [Rate limits](https://docs.context.dev/optimization/rate-limits.md): How many requests you can run at once on each plan, and the separate organization limits for management APIs.\n- [Troubleshooting](https://docs.context.dev/optimization/troubleshooting.md): Diagnose request errors, partial results, and empty data.\n- [Error codes](https://docs.context.dev/optimization/error-codes.md): Look up an error code and find out how to fix it.\n- [Usage and request logs](https://docs.context.dev/optimization/usage-and-logs.md): Filter requests by tag, inspect a response, and track credit use.\n- [Agent feedback](https://docs.context.dev/optimization/agent-feedback.md): Report an issue with an API, SDK, CLI, or docs page.\n- [Get help](https://docs.context.dev/optimization/get-help.md): Find answers and report problems, yourself or through your agent.\n- [Webhooks](https://docs.context.dev/webhooks.md): Verify signed events, retry failed deliveries, and replay events.\n- [Webhook events](https://docs.context.dev/webhooks/events.md): See when each webhook is sent and what it contains.\n- [Test webhooks](https://docs.context.dev/webhooks/testing.md): Receive a real webhook on your computer before you go live.\n- [Security](https://docs.context.dev/security/overview.md): Find the controls that protect your account, data, and agents.\n- [Restrict API access](https://docs.context.dev/security/restrict-access.md): Limit what a key can do and which websites it can reach.\n- [Access policies](https://docs.context.dev/optimization/access-policies.md): Control which domains your requests can access.\n- [Zero data retention](https://docs.context.dev/optimization/zero-data-retention.md): Choose per-request retention controls for web content and brand data.\n- [Redact personal data](https://docs.context.dev/security/redact-personal-data.md): Remove names, emails, and phone numbers before you store page content.\n- [Export logs to your security tools](https://docs.context.dev/security/export-logs.md): Send API request logs to Splunk, Datadog, or another log tool.\n- [Responsible use](https://docs.context.dev/optimization/responsible-use.md): Check how you can use and share the data you collect.\n- [ContextDevBot](https://docs.context.dev/bot.md): Identify scheduled search crawls, control page visits, and request removal from search results.\n- [Security and API stability](https://docs.context.dev/optimization/trust.md): Review data controls, service status, and API compatibility.\n- [OAuth apps](https://docs.context.dev/oauth-apps.md): Let users sign in or pay for API requests with their own Context.dev credits.\n- [Connect a user's account](https://docs.context.dev/oauth-apps/connect.md): Connect a user’s account and make requests from your server.\n- [CLI, desktop, and mobile apps](https://docs.context.dev/oauth-apps/native-apps.md): Connect from a CLI, desktop app, or mobile app without storing a client secret.\n- [Sign in with Context.dev](https://docs.context.dev/oauth-apps/sign-in.md): Use a Context.dev account to sign in to your product.\n- [OAuth reference](https://docs.context.dev/oauth-apps/reference.md): Endpoints, parameters, scopes, token lifetimes, and errors for Context.dev OAuth apps.\n- [Credits and pricing](https://docs.context.dev/account/credits.md): Check request costs, your balance, and when credits refill.\n- [Plans and billing](https://docs.context.dev/account/billing.md): Compare plan limits and manage payments, refills, and cancellation.\n- [API keys](https://docs.context.dev/account/api-keys.md): Create, restrict, and rotate API keys.\n- [Team access](https://docs.context.dev/account/team.md): Invite teammates and manage roles and single sign-on.\n- [Single sign-on](https://docs.context.dev/account/single-sign-on.md): Let your team sign in with your company identity provider.\n- [Scrape Anything](https://docs.context.dev/api-reference/web-scraping/scrape.md): Get HTML, Markdown, screenshots, images, bytes, and structured fields in one request. PDFs, DOCX, Excel, and 40+ other file types supported.\n- [Search Everything](https://docs.context.dev/api-reference/web-scraping/search.md): Search the entire internet for web pages, news articles, research papers, 1 billion people, and 100 million companies.\n- [Answer a question](https://docs.context.dev/api-reference/web-extraction/answers.md): Ask anything and get a researched answer in the exact JSON shape you want, with sources. Draws on the live web, 1 billion people, and 100 million companies.\n- [Retrieve a brand](https://docs.context.dev/api-reference/brand-intelligence/brand.md): Turn a domain, name, email, ticker, URL, or card transaction into a complete brand: logos, colors, fonts, website styles, social links, and company details.\n- [Map a site](https://docs.context.dev/api-reference/web-scraping/map.md): Map up to 100,000 URLs on a site in one call, with titles, descriptions, keywords, and language. Filter by regex or rank by topic.\n- [Crawl a site](https://docs.context.dev/api-reference/web-scraping/crawl.md): Give it one URL and get up to 500 pages back as clean Markdown. Control the crawl by depth, path, and subdomain. Need more? Batches crawl up to 100,000.\n- [Create a monitor](https://docs.context.dev/api-reference/monitors/create.md): Get alerted when a page, a sitemap, search results, or data on a site changes. Check as often as every 10 minutes and get a webhook for every change.\n- [List monitors](https://docs.context.dev/api-reference/monitors/list.md): See everything you're watching, newest first. Search by name, URL, or instructions, and filter by status, type, or tag.\n- [Retrieve a monitor](https://docs.context.dev/api-reference/monitors/retrieve.md): See what a monitor is watching, whether it's healthy, and the baseline it compares against.\n- [Update a monitor](https://docs.context.dev/api-reference/monitors/update.md): Change what you watch, how often, or who gets alerted. Pause and resume any time.\n- [Delete a monitor](https://docs.context.dev/api-reference/monitors/delete.md): Delete a monitor along with its runs, changes, and baseline. Future runs and pending webhook retries stop.\n- [Run a monitor now](https://docs.context.dev/api-reference/monitors/run.md): Check for changes right now, without touching the schedule. Returns a run ID to poll.\n- [List monitor runs](https://docs.context.dev/api-reference/monitors/runs.md): See every check a monitor has run, newest first, with its status, timing, and credits.\n- [Retrieve a monitor run](https://docs.context.dev/api-reference/monitors/retrieve-run.md): See how a run went: status, timing, credits, webhook deliveries, and the change it found, if any.\n- [List runs for all monitors](https://docs.context.dev/api-reference/monitors/account-runs.md): See every run across all your monitors in one feed, newest first.\n- [List monitor changes](https://docs.context.dev/api-reference/monitors/changes.md): See every change a monitor has caught, newest first, with the full diff and evidence.\n- [Retrieve a monitor change](https://docs.context.dev/api-reference/monitors/change.md): See exactly what changed: a plain-language summary, the diff, the URLs, and the evidence behind it.\n- [List changes for all monitors](https://docs.context.dev/api-reference/monitors/account-changes.md): See every change across all your monitors in one feed, newest first. Filter by monitor, type, tag, or time.\n- [Retrieve monitor limits](https://docs.context.dev/api-reference/monitors/limits.md): See how many monitors you have and how many your plan allows.\n- [Retrieve monitor credit usage](https://docs.context.dev/api-reference/monitors/credit-usage.md): See which monitors use the most credits. Filter by tag to split costs by customer, team, or project.\n- [Rotate a monitor webhook secret](https://docs.context.dev/api-reference/monitors/rotate-webhook-secret.md): Replace a monitor's webhook signing secret. The new one signs every delivery from now on, including retries.\n- [Submit a batch](https://docs.context.dev/api-reference/batches/submit.md): Scrape up to 100,000 URLs or crawl a site in one request. Optionally deliver results to Amazon S3 and receive a webhook when the batch finishes.\n- [List batches](https://docs.context.dev/api-reference/batches/list.md): See every batch you've run, newest first. Filter by status or tag, or search by ID, start URL, or domain.\n- [Retrieve a batch](https://docs.context.dev/api-reference/batches/retrieve.md): Track a batch as it runs: pages done, credits used, and download links when it finishes. Results are kept for 180 days.\n- [List batch results](https://docs.context.dev/api-reference/batches/results.md): Read a finished batch's results as JSON, page by page, in the same shape as POST /web/scrape. Results are kept for 180 days.\n- [Cancel a batch](https://docs.context.dev/api-reference/batches/cancel.md): Stop a batch and get your unused credits back. Pages already in progress finish first.\n- [Delete a batch](https://docs.context.dev/api-reference/batches/delete.md): Permanently delete a finished batch and its results. Its webhook deliveries can no longer be retried.\n- [Update the default S3 destination](https://docs.context.dev/api-reference/batches/set-storage.md): Test an S3 destination and save it for batches that omit storage. Returns the saved destination.\n- [Delete the default S3 setting](https://docs.context.dev/api-reference/batches/clear-storage.md): Remove the organization’s default S3 destination. Existing files and batches that already have a destination are unaffected.\n- [Search people](https://docs.context.dev/api-reference/people/search.md): Search 1 billion people in plain language, such as “VPs of sales at solar companies in California”, or with exact filters. Get their role, employer, skills, and profiles.\n- [Enrich a person](https://docs.context.dev/api-reference/people/enrich.md): Turn a work email, profile URL, or name into a full professional profile, with work history, education, and a match score from 0 to 100.\n- [Search companies](https://docs.context.dev/api-reference/company/search.md): Search 100 million companies in plain language, such as “Solar startups in California that raised a Series B”. Get headcount, revenue, funding, and social profiles.\n- [Search news](https://docs.context.dev/api-reference/news/search.md): Search news in plain language or track a company by name, domain, ticker, or ISIN. For company searches, set filterBy.primaryOnly to true to exclude secondary matches.\n- [Search research papers](https://docs.context.dev/api-reference/scholar/search.md): Search the full text of research papers from arXiv and Europe PMC. Get the passage that matches your question and a direct link to the full paper.\n- [Parse a file](https://docs.context.dev/api-reference/utility/parse.md): Turn PDFs, Word, Excel, PowerPoint, images, and 40+ other file types into clean Markdown. Set ocr=true to read scanned pages and images.\n- [Auto-complete a brand name](https://docs.context.dev/api-reference/brand-intelligence/search.md): Add brand autocomplete to any search box. Get up to 10 brands as your user types, ranked by popularity, each with a ready-to-use logo.\n- [Prefetch brand data](https://docs.context.dev/api-reference/utility/prefetch.md): Warm up a brand before you need it. Send a domain or work email, and the next lookup returns faster.\n- [Receive batch.completed events](https://docs.context.dev/api-reference/batches/webhooks/completed.md): Get notified when a batch finishes, with final page counts and download links.\n- [Receive batch.failed events](https://docs.context.dev/api-reference/batches/webhooks/failed.md): Get notified when a batch fails, with the reason and the pages that finished first.\n- [Receive batch.cancelled events](https://docs.context.dev/api-reference/batches/webhooks/cancelled.md): Get notified when a batch is cancelled, with the pages that finished first.\n- [Receive change.detected events](https://docs.context.dev/api-reference/monitors/webhook-payload.md): Get notified when a monitor catches a change, with the full diff and evidence in the payload.\n- [Receive run.completed events](https://docs.context.dev/api-reference/monitors/webhook-run-completed.md): Get notified after every completed run, even when nothing changed.\n- [List webhook deliveries](https://docs.context.dev/api-reference/webhooks/list.md): See every webhook sent for your batches or monitors in the last 30 days, newest first. Filter by source, status, or time.\n- [Retrieve a webhook delivery](https://docs.context.dev/api-reference/webhooks/retrieve.md): Find out whether a webhook arrived, what happened on the last attempt, and when the next retry is due.\n- [List webhook delivery attempts](https://docs.context.dev/api-reference/webhooks/attempts.md): See every attempt to deliver a webhook, newest first, with the status code or error from your endpoint.\n- [Retry a webhook delivery](https://docs.context.dev/api-reference/webhooks/retry.md): Missed a webhook? Resend the original payload to your current URL, signed with your current secret. Available for 7 days after the event.\n- [List request logs](https://docs.context.dev/api-reference/logs/list.md): See your organization's API requests in one searchable feed, newest first. Filter by endpoint, key, status, error, tag, or text. Includes batches and monitor runs.\n- [Retrieve a request log](https://docs.context.dev/api-reference/logs/retrieve.md): Open any request to see what you sent, what came back, how long it took, and what it cost.\n- [Retrieve credit usage](https://docs.context.dev/api-reference/usage/retrieve.md): See your credit balance, usage this period, next refill, and plan limits in one call.\n- [Retrieve usage history](https://docs.context.dev/api-reference/usage/history.md): Chart up to a year of credits and requests by hour, day, or month. Break them down by endpoint, API key, or status code.\n- [Create an access policy](https://docs.context.dev/api-reference/access-policies/create.md): Control exactly which websites your requests, API keys, or whole organization can reach. Create an allowlist or a blocklist in one call.\n- [List access policies](https://docs.context.dev/api-reference/access-policies/list.md): See every access policy in your organization, newest first.\n- [Retrieve an access policy](https://docs.context.dev/api-reference/access-policies/retrieve.md): See which domains a policy covers and exactly where it applies.\n- [Update an access policy](https://docs.context.dev/api-reference/access-policies/update.md): Change a policy's domains or scope. Updates apply right away, even to running batches and monitors. Fields you leave out stay the same.\n- [Delete an access policy](https://docs.context.dev/api-reference/access-policies/delete.md): Delete an access policy. Requests, batches, and monitors that still list it in policies start failing, so remove it from them first.\n- [List browser profiles](https://docs.context.dev/api-reference/browser-profiles/list.md): See every saved sign-in your organization can scrape with, newest first. Pass a profile's id to POST /web/scrape as sharedParams.profile.profileId to scrape as that user.\n- [Submit agent feedback](https://docs.context.dev/api-reference/feedback/submit.md): Found a bug, a wrong result, or a docs mismatch? Report it straight to the Context.dev team from your code or agent.\n- [Use cases](https://docs.context.dev/use-cases.md): Choose a project and see which APIs to use, what to save, and how to handle missing data.\n- [Give an agent web search and page reading](https://docs.context.dev/use-cases/live-web-context-for-agents.md): Limit search requests and cite only pages the agent could read.\n- [Build a knowledge base from websites and PDFs](https://docs.context.dev/use-cases/build-rag-from-websites.md): Turn pages and files into searchable passages with citations.\n- [Build a dataset from web pages](https://docs.context.dev/use-cases/structured-web-datasets.md): Track changes to structured data without overwriting earlier observations.\n- [Compare competitor pricing](https://docs.context.dev/use-cases/competitor-research.md): Compare equivalent plans and link each price to its source.\n- [Research papers and PDFs with citations](https://docs.context.dev/use-cases/research-with-pdfs.md): Verify each citation against the original text.\n- [Summarize website changes](https://docs.context.dev/use-cases/website-change-digests.md): Group verified alerts into a digest and flag checks that failed.\n- [Enrich signups and leads](https://docs.context.dev/use-cases/lead-enrichment.md): Suggest company details from a work email while preserving edits.\n- [Build a company directory with logos](https://docs.context.dev/use-cases/company-directory-logos.md): Show company logos and keep names readable if an image is missing.\n- [Show merchants in a transaction feed](https://docs.context.dev/use-cases/merchant-transaction-feeds.md): Match statement descriptions to merchants and keep user corrections.\n- [Prefill a workspace at signup](https://docs.context.dev/use-cases/faster-onboarding-flows.md): Suggest a company name, logo, and colors without delaying signup.\n- [Reuse branding across templates](https://docs.context.dev/use-cases/branded-documents.md): Apply approved colors, logos, and fonts to documents and other content.\n- [Prepare a campaign brief](https://docs.context.dev/use-cases/branded-campaign-assets.md): Combine logos, colors, and website copy in a reusable brief.\n- [Build a branded email template](https://docs.context.dev/use-cases/custom-email-templates.md): Apply company colors and imagery to an HTML email and test the result.\n- [Generate a website from a domain](https://docs.context.dev/use-cases/generate-branded-websites.md): Turn a website’s styles into a theme you can edit and preview.\n- [Personalize a sales demo](https://docs.context.dev/use-cases/personalized-sales-demos.md): Use a prospect’s branding and verified company details in a demo.\n- [Integrations](https://docs.context.dev/integrations/overview.md): Find the setup guide for your AI tool, framework, or platform.\n- [Claude Code](https://docs.context.dev/integrations/claude-code.md): Search the web and read pages from Claude Code.\n- [Codex](https://docs.context.dev/integrations/codex.md): Search the web and read pages from Codex.\n- [Gemini CLI](https://docs.context.dev/integrations/gemini-cli.md): Search the web and read documents from Gemini CLI.\n- [OpenCode](https://docs.context.dev/integrations/opencode.md): Search the web and read pages from OpenCode.\n- [Amp](https://docs.context.dev/integrations/amp.md): Search the web and read pages from Amp.\n- [Crush](https://docs.context.dev/integrations/crush.md): Search the web and read pages from Crush.\n- [Factory Droid](https://docs.context.dev/integrations/factory-droid.md): Search the web and read pages from Factory Droid.\n- [Goose](https://docs.context.dev/integrations/goose.md): Search the web and read pages from Goose.\n- [Grok Build](https://docs.context.dev/integrations/grok-build.md): Search the web and read pages from Grok Build.\n- [Hermes Agent](https://docs.context.dev/integrations/hermes.md): Search the web and read pages from Hermes Agent.\n- [Kimi Code](https://docs.context.dev/integrations/kimi-code.md): Search the web and read pages from Kimi Code.\n- [Pi](https://docs.context.dev/integrations/pi.md): Search the web and read pages from the Pi coding agent.\n- [Qwen Code](https://docs.context.dev/integrations/qwen-code.md): Search the web and read pages from Qwen Code.\n- [Rovo Dev](https://docs.context.dev/integrations/rovo-dev.md): Search the web and read pages from Atlassian Rovo Dev.\n- [Warp](https://docs.context.dev/integrations/warp.md): Search the web and read pages from Warp.\n- [Cursor](https://docs.context.dev/integrations/cursor-plugin.md): Search and read pages while you code in Cursor.\n- [VS Code](https://docs.context.dev/integrations/vs-code.md): Search the web and read pages from GitHub Copilot in VS Code.\n- [GitHub Copilot](https://docs.context.dev/integrations/github-copilot.md): Search the web and read pages from Copilot CLI and the coding agent.\n- [Visual Studio](https://docs.context.dev/integrations/visual-studio.md): Search the web and read pages from Visual Studio.\n- [JetBrains IDEs](https://docs.context.dev/integrations/jetbrains.md): Search the web and read pages from AI Assistant in JetBrains IDEs.\n- [Windsurf](https://docs.context.dev/integrations/windsurf.md): Search the web and read pages from Windsurf, now Devin Desktop.\n- [Antigravity](https://docs.context.dev/integrations/antigravity.md): Search the web and read pages from Google Antigravity.\n- [Cline](https://docs.context.dev/integrations/cline.md): Search the web and read pages from Cline.\n- [Kiro](https://docs.context.dev/integrations/kiro.md): Search the web and read pages from Kiro.\n- [Amazon Q Developer](https://docs.context.dev/integrations/amazon-q.md): Search the web and read pages from Amazon Q in your editor.\n- [Zencoder](https://docs.context.dev/integrations/zencoder.md): Search the web and read pages from Zencoder.\n- [Claude](https://docs.context.dev/integrations/claude-connector.md): Search the web, read files, and look up companies in Claude.\n- [ChatGPT](https://docs.context.dev/integrations/chatgpt-plugin.md): Search the web and retrieve company data in ChatGPT.\n- [LM Studio](https://docs.context.dev/integrations/lm-studio.md): Let local models search the web and read pages.\n- [Cherry Studio](https://docs.context.dev/integrations/cherry-studio.md): Search the web and read pages from Cherry Studio.\n- [WorkBuddy](https://docs.context.dev/integrations/workbuddy.md): Search the web and read pages from WorkBuddy.\n- [OpenAI](https://docs.context.dev/integrations/openai.md): Give OpenAI models live web search and page reading.\n- [Anthropic](https://docs.context.dev/integrations/anthropic.md): Give Claude live web search and page reading through the Claude API.\n- [Google Gemini](https://docs.context.dev/integrations/gemini.md): Give Gemini models live web search and page reading.\n- [OpenRouter](https://docs.context.dev/integrations/openrouter.md): Give any OpenRouter model that supports tools live web search.\n- [Vercel AI SDK](https://docs.context.dev/integrations/vercel-ai-sdk.md): Add live web search and page reading to the AI SDK.\n- [LangChain](https://docs.context.dev/integrations/langchain.md): Add web search, scraping, and company lookup tools to a LangChain agent.\n- [LangGraph](https://docs.context.dev/integrations/langgraph.md): Build a LangGraph agent that searches and reads the web.\n- [LlamaIndex](https://docs.context.dev/integrations/llamaindex.md): Load web pages into LlamaIndex, or give an agent live search.\n- [Mastra](https://docs.context.dev/integrations/mastra.md): Add live web search and page reading to a Mastra agent.\n- [CrewAI](https://docs.context.dev/integrations/crewai.md): Give a CrewAI crew live web search and page reading.\n- [Google ADK](https://docs.context.dev/integrations/google-adk.md): Give a Google Agent Development Kit agent live web tools.\n- [AutoGen](https://docs.context.dev/integrations/autogen.md): Give an AutoGen agent live web search and page reading.\n- [CAMEL](https://docs.context.dev/integrations/camel.md): Give a CAMEL agent live web search and page reading.\n- [PraisonAI](https://docs.context.dev/integrations/praison.md): Give a PraisonAI agent live web search and page reading.\n- [Neuron AI](https://docs.context.dev/integrations/neuron.md): Give a Neuron AI agent in PHP live web tools.\n- [Jev](https://docs.context.dev/integrations/jev.md): Check web pages with typed yes-or-no questions in Jev.\n- [Replit](https://docs.context.dev/integrations/replit.md): Give Replit Agent access to live web and company data.\n- [Smithery](https://docs.context.dev/integrations/smithery.md): Connect an MCP client or run Context.dev tools from the Smithery CLI.\n- [Eve](https://docs.context.dev/integrations/eve.md): Connect each Eve user to their own Context.dev account.\n- [OpenClaw](https://docs.context.dev/integrations/openclaw.md): Search and read web pages in OpenClaw.\n- [ElevenLabs Agents](https://docs.context.dev/integrations/elevenlabs.md): Let a voice agent search the web during a call.\n- [Anchor Browser](https://docs.context.dev/integrations/anchor-browser.md): Research public pages with Context.dev and complete signed-in tasks in an Anchor Browser session.\n- [Composio](https://docs.context.dev/integrations/composio.md): Give agents web, document, and brand tools through Composio.\n- [Scalekit](https://docs.context.dev/integrations/scalekit.md): Connect agents to Context.dev through Scalekit AgentKit.\n- [Swytchcode](https://docs.context.dev/integrations/swytchcode.md): Call Context.dev tools from an agent through Swytchcode.\n- [Convex](https://docs.context.dev/integrations/convex.md): Read pages and retrieve company data in Convex actions.\n- [Neon](https://docs.context.dev/integrations/neon.md): Run Context.dev APIs as Neon Functions.\n- [MCPorter](https://docs.context.dev/integrations/mcporter.md): Call Context.dev tools from scripts with MCPorter.\n- [Executor](https://docs.context.dev/integrations/executor.md): Add Context.dev to Executor and share it with your agents.\n- [Cloudflare MCP portals](https://docs.context.dev/integrations/cloudflare-mcp-portals.md): Share Context.dev with your team through a Cloudflare MCP portal.\n- [Next.js](https://docs.context.dev/integrations/nextjs.md): Search the web and read pages from a Next.js app.\n- [Remix 2 and React Router](https://docs.context.dev/integrations/remix.md): Load web data in React Router or Remix 2.\n- [Nuxt](https://docs.context.dev/integrations/nuxt.md): Add web search and page reading to a Nuxt app.\n- [SvelteKit](https://docs.context.dev/integrations/sveltekit.md): Add web search and page reading to a SvelteKit app.\n- [Astro](https://docs.context.dev/integrations/astro.md): Use live web data in an Astro site.\n- [Express](https://docs.context.dev/integrations/express.md): Add web search and page reading to an Express API.\n- [NestJS](https://docs.context.dev/integrations/nestjs.md): Add web search and page reading to a NestJS app.\n- [Fastify](https://docs.context.dev/integrations/fastify.md): Add web search and page reading to a Fastify server.\n- [Hono](https://docs.context.dev/integrations/hono.md): Add web search and page reading to a Hono app.\n- [Bun](https://docs.context.dev/integrations/bun.md): Use Context.dev with the Bun runtime.\n- [FastAPI](https://docs.context.dev/integrations/fastapi.md): Add web search and page reading to a FastAPI app.\n- [Django](https://docs.context.dev/integrations/django.md): Add web search and page reading to a Django project.\n- [Flask](https://docs.context.dev/integrations/flask.md): Add web search and page reading to a Flask app.\n- [Laravel](https://docs.context.dev/integrations/laravel.md): Add web search and page reading to a Laravel app.\n- [Ruby on Rails](https://docs.context.dev/integrations/rails.md): Add web search and page reading to a Rails app.\n- [Java](https://docs.context.dev/integrations/java.md): Search the web and read pages from Java.\n- [Spring Boot](https://docs.context.dev/integrations/spring-boot.md): Add web search and page reading to a Spring Boot app.\n- [.NET](https://docs.context.dev/integrations/dotnet.md): Search the web and read pages from C#.\n- [ASP.NET Core](https://docs.context.dev/integrations/aspnet-core.md): Add web search and page reading to an ASP.NET Core app.\n- [Rust](https://docs.context.dev/integrations/rust.md): Search the web and read pages from Rust.\n- [Elixir](https://docs.context.dev/integrations/elixir.md): Search the web and read pages from Elixir.\n- [Vercel Functions](https://docs.context.dev/integrations/vercel-functions.md): Search the web and read pages from Vercel Functions.\n- [Cloudflare Workers](https://docs.context.dev/integrations/cloudflare-workers.md): Search the web and read pages from a Cloudflare Worker.\n- [AWS Lambda](https://docs.context.dev/integrations/aws-lambda.md): Search the web and read pages from a Lambda function.\n- [Supabase Edge Functions](https://docs.context.dev/integrations/supabase-edge-functions.md): Search the web and read pages from a Supabase Edge Function.\n- [Deno Deploy](https://docs.context.dev/integrations/deno-deploy.md): Search the web and read pages from Deno.\n- [Zapier](https://docs.context.dev/nocode/zapier.md): Enrich spreadsheet rows, research websites, and send change alerts with Context.dev in Zapier.\n- [Make](https://docs.context.dev/nocode/make.md): Retrieve a company profile in Make and pass its fields to the next step.\n- [n8n](https://docs.context.dev/nocode/n8n.md): Search the web and read pages in an n8n workflow.\n- [Dify](https://docs.context.dev/nocode/dify.md): Give a Dify app live web search and page reading.\n- [Langflow](https://docs.context.dev/nocode/langflow.md): Give a Langflow flow live web search and page reading.\n- [Flowise](https://docs.context.dev/nocode/flowise.md): Give a Flowise agent live web search and page reading.\n- [Pipedream](https://docs.context.dev/nocode/pipedream.md): Search the web and read pages in a Pipedream workflow.\n- [Tines](https://docs.context.dev/nocode/tines.md): Search the web and read pages in a Tines story.\n- [Lovable](https://docs.context.dev/nocode/lovable.md): Use Context.dev while you build in Lovable, and in the app you publish.\n- [Spreadsheets](https://docs.context.dev/nocode/spreadsheets.md): Display company logos in Google Sheets and Microsoft Excel with Logo Link.\n- [Changelog](https://docs.context.dev/changelog.md): New features, improvements, and changes that affect your integration.\n\n## OpenAPI Specs\n\n- [openapi](/openapi.json)\n\n\nThis documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.",
+ "pages": [
+  {
+   "url": "https://docs.context.dev/quickstart",
+   "markdown": "---\nagent:\n  instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.\n  endpoint: https://docs.context.dev/.well-known/search?q={query}\n  method: GET\n  documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/\n---\n\n> ## Documentation Index\n> Fetch the complete documentation index at: https://docs.context.dev/llms.txt\n> Use this file to discover all available pages before exploring further.\n\n> ## Agent Instructions\n> Context.dev can search the web and read public pages without an account. If the user asks to use Context.dev for a search or page read, use the installed CLI, or try `curl -sSL https://r.context.dev/https://example.com` for a page and `curl -sSL https://s.context.dev/how+to+read+a+sitemap` for search. Do not install software, change settings, or start signup unless the user requests or approves setup. A request to set up Context.dev means the CLI and an account, with one approval in the user's browser. Follow https://docs.context.dev/agent-quickstart.md until both are done, unless the user only wants the CLI. CLI sign-in is separate from application access: apps use CONTEXT_DEV_API_KEY. Never print, log, commit, or ask for a key in chat. The CLI is the default with a shell, not the only choice. Other ways to connect: the hosted MCP server at https://mcp.context.dev/mcp, the Claude and ChatGPT listings, the REST API and SDKs with an API key (https://www.context.dev/auth.md), keyless requests (https://docs.context.dev/keyless.md), and AgentID for an agent with its own AgentMail inbox. The agent quickstart covers each one.\n\n# Quickstart\n\n> Get an API key, choose cURL or an SDK, and read a page as Markdown.\n\nFor help from a coding agent, use the [Agent quickstart](https://docs.context.dev/agent-quickstart.md).\n\nFrom a terminal, [install the CLI](https://docs.context.dev/install-cli.md#install) to search the web and read public pages without an API key. Run `context-dev login` to [sign in through your browser](https://docs.context.dev/install-cli.md#sign-in).\n\n## 1. Get an API key\n\nOpen [API keys](https://www.context.dev/dashboard/api-keys) to create or copy a secret key. Sign up first if you need an account. Set it in the shell where you'll run the example:\n\n```bash theme={\"theme\":\"css-variables\"}\nexport CONTEXT_DEV_API_KEY=\"ctxt_secret_...\"\n```\n\nKeep the key on your server. Don't commit it or put it in browser code. [API keys](https://docs.context.dev/account/api-keys.md) covers permissions and rotation.\n\n## 2. Choose your client\n\nChoose cURL or install an [SDK](https://docs.context.dev/sdks) for your language. These commands work on macOS, Linux, or WSL.\n\n```bash TypeScript theme={\"theme\":\"css-variables\"}\nnpm install context.dev\nnpm install --save-dev tsx\n```\n\n```bash Python theme={\"theme\":\"css-variables\"}\npython3 -m venv .venv\nsource .venv/bin/activate\npython -m pip install context.dev\n```\n\n```bash Ruby theme={\"theme\":\"css-variables\"}\ngem install context.dev\n```\n\n```bash Go theme={\"theme\":\"css-variables\"}\ngo mod init example.com/context-quickstart\ngo get github.com/context-dot-dev/context-go-sdk/v2\n```\n\n```bash PHP theme={\"theme\":\"css-variables\"}\ncomposer require \"context-dev/context-dev-php:^2.37\" guzzlehttp/guzzle\n```\n\n```bash cURL theme={\"theme\":\"css-variables\"}\ncurl --version\n```\n\nSkip `go mod init` if your project already has a `go.mod`. Save the SDK example in a file and run it with the matching command:\n\n| Client | File | Run |\n| - | - | - |\n| cURL | No file needed | Paste the command into your terminal. |\n| TypeScript | `example.mts` | `npx tsx example.mts` |\n| Python | `example.py` | `python example.py` |\n| Ruby | `example.rb` | `ruby example.rb` |\n| Go | `main.go` | `go run main.go` |\n| PHP | `example.php`, beside `vendor` | `php example.php` |\n\n## 3. Make a request\n\nThis request fetches `example.com` and returns its main content as Markdown. `formats` chooses the outputs, and one request can combine several.\n\n```typescript TypeScript theme={\"theme\":\"css-variables\"}\nimport ContextDev from \"context.dev\";\n\nconst client = new ContextDev({ apiKey: process.env.CONTEXT_DEV_API_KEY });\n\nconst page = await client.web.scrape({\n  url: \"https://example.com\",\n  formats: { markdown: true },\n  sharedParams: { mainContentOnly: true },\n});\n\nconsole.log(page.markdown.data);\n```\n\n```python Python theme={\"theme\":\"css-variables\"}\nimport os\nfrom context.dev import ContextDev\n\nclient = ContextDev(api_key=os.environ[\"CONTEXT_DEV_API_KEY\"])\n\npage = client.web.scrape(\n    url=\"https://example.com\",\n    formats={\"markdown\": True},\n    shared_params={\"main_content_only\": True},\n)\n\nprint(page.markdown.data)\n```\n\n```ruby Ruby theme={\"theme\":\"css-variables\"}\nrequire \"cgi/core\"\nrequire \"context_dev\"\n\nclient = ContextDev::Client.new(api_key: ENV.fetch(\"CONTEXT_DEV_API_KEY\"))\n\npage = client.web.scrape(\n  url: \"https://example.com\",\n  formats: {markdown: true},\n  shared_params: {main_content_only: true},\n)\n\nputs page.markdown.data\n```\n\n```go Go theme={\"theme\":\"css-variables\"}\npackage main\n\nimport (\n    \"context\"\n    \"fmt\"\n    \"os\"\n\n    contextdev \"github.com/context-dot-dev/context-go-sdk/v2\"\n    \"github.com/context-dot-dev/context-go-sdk/v2/option\"\n)\n\nfunc main() {\n    client := contextdev.NewClient(option.WithAPIKey(os.Getenv(\"CONTEXT_DEV_API_KEY\")))\n\n    page, err := client.Web.Scrape(context.Background(), contextdev.WebScrapeParams{\n        URL:          \"https://example.com\",\n        Formats:      contextdev.WebScrapeParamsFormats{Markdown: contextdev.Bool(true)},\n        SharedParams: contextdev.WebScrapeParamsSharedParams{MainContentOnly: contextdev.Bool(true)},\n    })\n    if err != nil {\n        panic(err)\n    }\n\n    fmt.Println(page.Markdown.Data)\n}\n```\n\n```php PHP theme={\"theme\":\"css-variables\"}\n<?php\n\nrequire __DIR__.'/vendor/autoload.php';\n\nuse ContextDev\\Client;\n\n$client = new Client(apiKey: getenv('CONTEXT_DEV_API_KEY'));\n\n$page = $client->web->scrape(\n    formats: ['markdown' => true],\n    url: 'https://example.com',\n    sharedParams: ['mainContentOnly' => true],\n);\n\necho $page->markdown->data, PHP_EOL;\n```\n\n```bash cURL theme={\"theme\":\"css-variables\"}\ncurl https://api.context.dev/v1/web/scrape \\\n  --request POST \\\n  --header \"Authorization: Bearer $CONTEXT_DEV_API_KEY\" \\\n  --header \"Content-Type: application/json\" \\\n  --data '{\n    \"url\": \"https://example.com\",\n    \"formats\": { \"markdown\": true },\n    \"sharedParams\": { \"mainContentOnly\": true }\n  }'\n```\n\n## 4. Check the result\n\nThe SDK examples print the page's Markdown, which starts with `# Example Domain`. cURL prints the whole JSON response. Each output includes `requested`, `success`, and `data`. Here’s a shortened response.\n\n```json Response (trimmed) theme={\"theme\":\"css-variables\"}\n{\n  \"url\": \"https://example.com\",\n  \"markdown\": {\n    \"requested\": true,\n    \"success\": true,\n    \"data\": \"# Example Domain\\n\\nThis domain is for use in documentation examples without needing permission.\"\n  },\n  \"html\": { \"requested\": false, \"success\": null, \"data\": null },\n  \"metadata\": { \"title\": \"Example Domain\" },\n  \"cache_metadata\": { \"status\": \"miss\", \"age_ms\": 0 },\n  \"request_id\": \"3f1c2a6e-8b4d-4c1e-9f0a-2d7b5e6c8a91\"\n}\n```\n\nA `200` response can still contain a failed output, so check `success` before you read `data`. A failed output has `success: false`, `data: null`, and an `error_code` and `message` that explain the failure; the other outputs are unaffected. Outputs you didn't request have `success: null`.\n\nCached outputs can be up to three days old by default. Set `maxAgeMs: 0` to fetch a fresh copy; [Freshness and caching](https://docs.context.dev/scrape/freshness-and-caching.md) has the details.\n\n## Try another API\n\nUse the same bearer token and base URL, `https://api.context.dev/v1`.\n\n| To get | Use | Send |\n| - | - | - |\n| A screenshot or structured data | [Scrape Anything](https://docs.context.dev/scrape/overview#formats) | A URL and the outputs you need in `formats` |\n| Links, news, papers, people, or companies | [Search Everything](https://docs.context.dev/search/overview) | A `query` and optional [index](https://docs.context.dev/search/filters.md) |\n| A researched answer | [Answer](https://docs.context.dev/answers/overview) | A `task` and optional example object in `json_format` |\n| A logo and brand colors | [Brand](https://docs.context.dev/brand/overview) | `{\"type\":\"by_domain\",\"domain\":\"stripe.com\"}` |\n| A site’s URLs | [Map](https://docs.context.dev/map/overview) | `domain=stripe.com` in the query string |\n\nFor multiple pages, [crawl a site](https://docs.context.dev/crawl/overview) or [submit a list of URLs](https://docs.context.dev/batches/overview). To track changes over time, [create a monitor](https://docs.context.dev/monitors/overview).\n\n## If the request fails\n\n| Status | What to do |\n| - | - |\n| `402` | `USAGE_EXCEEDED`: inspect free usage and [billing information](https://docs.context.dev/account/billing.md); wait for sufficient credits before retrying. |\n| `401` | Read `error_code`. `NOT_FOUND` means the key is missing or wrong in this process, and `DISABLED` means the key was turned off. A request sent without a key was refused for the reason in `message`; send an API key instead. |\n| `400` | Read `message` and `error_code`, fix the request, and don't retry it unchanged. |\n| `408` | The request reached its `timeoutOpts` deadline. See [Timeouts](https://docs.context.dev/optimization/timeouts.md). |\n| `429` | For `KEYLESS_LIMIT_REACHED`, search and scrape share the exhausted quota. Stop until 00:00 UTC or sign in. For temporary limits such as `RATE_LIMITED`, wait for `Retry-After` before trying again. |\n\n[Troubleshooting](https://docs.context.dev/optimization/troubleshooting.md) covers other statuses and error codes.\n\n## Next steps\n\nChoose a [use case](https://docs.context.dev/use-cases.md), look up [request parameters](https://docs.context.dev/api-reference/web-scraping/scrape.md), or review the [production checklist](https://docs.context.dev/optimization/best-practices.md).\n\n\nThis documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.",
+   "metadata": {
+    "statusCode": 200
+   }
+  },
+  {
+   "url": "https://docs.context.dev/introduction",
+   "markdown": "---\nagent:\n  instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.\n  endpoint: https://docs.context.dev/.well-known/search?q={query}\n  method: GET\n  documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/\n---\n\n> ## Documentation Index\n> Fetch the complete documentation index at: https://docs.context.dev/llms.txt\n> Use this file to discover all available pages before exploring further.\n\n> ## Agent Instructions\n> Context.dev can search the web and read public pages without an account. If the user asks to use Context.dev for a search or page read, use the installed CLI, or try `curl -sSL https://r.context.dev/https://example.com` for a page and `curl -sSL https://s.context.dev/how+to+read+a+sitemap` for search. Do not install software, change settings, or start signup unless the user requests or approves setup. A request to set up Context.dev means the CLI and an account, with one approval in the user's browser. Follow https://docs.context.dev/agent-quickstart.md until both are done, unless the user only wants the CLI. CLI sign-in is separate from application access: apps use CONTEXT_DEV_API_KEY. Never print, log, commit, or ask for a key in chat. The CLI is the default with a shell, not the only choice. Other ways to connect: the hosted MCP server at https://mcp.context.dev/mcp, the Claude and ChatGPT listings, the REST API and SDKs with an API key (https://www.context.dev/auth.md), keyless requests (https://docs.context.dev/keyless.md), and AgentID for an agent with its own AgentMail inbox. The agent quickstart covers each one.\n\n# Context.dev documentation\n\n> Try `curl https://r.context.dev/https://example.com` or `curl https://s.context.dev/best+vector+databases` without an API key.\n\n# The web data API for AI agents\n\nRead a page, find sources, or ask a question. Try your first request without an API key.\n\n[Quickstart](https://docs.context.dev/quickstart.md)\n\n```bash cURL theme={\"theme\":\"css-variables\"}\n# Read a page as Markdown\ncurl https://r.context.dev/https://example.com\n\n# Find sources on the web\ncurl https://s.context.dev/best+vector+databases\n```\n\n[URL shortcuts](https://docs.context.dev/url-shortcuts.md) are free to try. [See limits](https://docs.context.dev/keyless.md)\n\n## Core APIs\n\nChoose what you want back. The [API reference](https://docs.context.dev/api-reference/web-scraping/scrape.md) lists every parameter.\n\n[![](https://mintcdn.com/branddev/ai9WsPVRhVqPOiPU/images/api-icons/source-code.svg?fit=max\\&auto=format\\&n=ai9WsPVRhVqPOiPU\\&q=85\\&s=07bda2c841222288dceb20ffe1343ac0)Scrape\nTurn a URL into Markdown, a screenshot, or structured data, or upload a file to parse.](https://docs.context.dev/scrape/overview)\n\n[![](https://mintcdn.com/branddev/ai9WsPVRhVqPOiPU/images/api-icons/search01.svg?fit=max\\&auto=format\\&n=ai9WsPVRhVqPOiPU\\&q=85\\&s=8ffb42ddd70663d552fe13d69890d4d0)Search\nFind pages, news, papers, people, or companies.](https://docs.context.dev/search/overview)\n\n[![](https://mintcdn.com/branddev/ai9WsPVRhVqPOiPU/images/api-icons/ai-brain01.svg?fit=max\\&auto=format\\&n=ai9WsPVRhVqPOiPU\\&q=85\\&s=6a681f2fb24fac35457dbf3c916c6458)Answer\nAsk a question and get JSON with sources.](https://docs.context.dev/answers/overview)\n\n[![](https://mintcdn.com/branddev/ai9WsPVRhVqPOiPU/images/api-icons/color-picker.svg?fit=max\\&auto=format\\&n=ai9WsPVRhVqPOiPU\\&q=85\\&s=21f8654350061b074e715324da581b27)Brand\nGet a company’s logo, colors, fonts, and profile.](https://docs.context.dev/brand/overview)\n\n[![](https://mintcdn.com/branddev/ai9WsPVRhVqPOiPU/images/api-icons/maps.svg?fit=max\\&auto=format\\&n=ai9WsPVRhVqPOiPU\\&q=85\\&s=57da4fedaef529754f2ba34767abf446)Map\nList the URLs on a site and filter them by topic or path.](https://docs.context.dev/map/overview)\n\n## Automation\n\nWork across pages or check for changes over time.\n\n[Crawl\nFollow links and read up to 500 pages in one request.](https://docs.context.dev/crawl/overview)\n\n[Monitor\nWatch a page, site, or search and get notified when it changes.](https://docs.context.dev/monitors/overview)\n\n[Batch\nProcess up to 100,000 URLs or run a large crawl in the background.](https://docs.context.dev/batches/overview)\n\n## Use cases\n\n[Browse all recipes](https://docs.context.dev/use-cases.md) for examples and prompts for your agent.\n\n[Web research\nGive an agent search and reading tools that cite their sources.](https://docs.context.dev/use-cases/live-web-context-for-agents.md)\n\n[Lead enrichment\nFill in company details from a work email.](https://docs.context.dev/use-cases/lead-enrichment.md)\n\n[Change alerts\nTurn website updates into a daily digest.](https://docs.context.dev/use-cases/website-change-digests.md)\n\n## Setup\n\nGive your agent the [setup prompt](https://docs.context.dev/agent-quickstart.md) or point it to [llms.txt](https://docs.context.dev/llms.txt).\n\n[SDKs\nTypeScript, Python, Ruby, Go, and PHP.](https://docs.context.dev/sdks)\n\n[MCP\nConnect your assistant to Context.dev.](https://docs.context.dev/install-mcp.md)\n\n[CLI\nSearch and read pages from a terminal or agent.](https://docs.context.dev/install-cli.md)\n\n[API keys\nCreate a key and set permissions.](https://docs.context.dev/account/api-keys.md)\n\n[Credits\nCheck the cost of each operation.](https://docs.context.dev/account/credits.md)\n\n[Production\nPlan for limits, retries, and errors.](https://docs.context.dev/optimization/best-practices.md)\n\n## Try an SDK\n\nFollow the [quickstart](https://docs.context.dev/quickstart.md) to install your SDK and set your API key. This request reads the main text of a page as Markdown.\n\n```typescript TypeScript theme={\"theme\":\"css-variables\"}\nimport ContextDev from \"context.dev\";\n\nconst client = new ContextDev({ apiKey: process.env.CONTEXT_DEV_API_KEY });\n\nconst page = await client.web.scrape({\n  url: \"https://example.com\",\n  formats: { markdown: true },\n  sharedParams: { mainContentOnly: true },\n});\n\nconsole.log(page.markdown.data);\n```\n\n```python Python theme={\"theme\":\"css-variables\"}\nimport os\nfrom context.dev import ContextDev\n\nclient = ContextDev(api_key=os.environ[\"CONTEXT_DEV_API_KEY\"])\n\npage = client.web.scrape(\n    url=\"https://example.com\",\n    formats={\"markdown\": True},\n    shared_params={\"main_content_only\": True},\n)\n\nprint(page.markdown.data)\n```\n\n```ruby Ruby theme={\"theme\":\"css-variables\"}\nrequire \"cgi/core\"\nrequire \"context_dev\"\n\nclient = ContextDev::Client.new(api_key: ENV.fetch(\"CONTEXT_DEV_API_KEY\"))\n\npage = client.web.scrape(\n  url: \"https://example.com\",\n  formats: {markdown: true},\n  shared_params: {main_content_only: true},\n)\n\nputs page.markdown.data\n```\n\n```go Go theme={\"theme\":\"css-variables\"}\npackage main\n\nimport (\n    \"context\"\n    \"fmt\"\n    \"os\"\n\n    contextdev \"github.com/context-dot-dev/context-go-sdk/v2\"\n    \"github.com/context-dot-dev/context-go-sdk/v2/option\"\n)\n\nfunc main() {\n    client := contextdev.NewClient(option.WithAPIKey(os.Getenv(\"CONTEXT_DEV_API_KEY\")))\n\n    page, err := client.Web.Scrape(context.Background(), contextdev.WebScrapeParams{\n        URL:          \"https://example.com\",\n        Formats:      contextdev.WebScrapeParamsFormats{Markdown: contextdev.Bool(true)},\n        SharedParams: contextdev.WebScrapeParamsSharedParams{MainContentOnly: contextdev.Bool(true)},\n    })\n    if err != nil {\n        panic(err)\n    }\n\n    fmt.Println(page.Markdown.Data)\n}\n```\n\n```php PHP theme={\"theme\":\"css-variables\"}\n<?php\n\nrequire __DIR__.'/vendor/autoload.php';\n\nuse ContextDev\\Client;\n\n$client = new Client(apiKey: getenv('CONTEXT_DEV_API_KEY'));\n\n$page = $client->web->scrape(\n    formats: ['markdown' => true],\n    url: 'https://example.com',\n    sharedParams: ['mainContentOnly' => true],\n);\n\necho $page->markdown->data, PHP_EOL;\n```\n\n```bash cURL theme={\"theme\":\"css-variables\"}\ncurl https://api.context.dev/v1/web/scrape \\\n  --request POST \\\n  --header \"Authorization: Bearer $CONTEXT_DEV_API_KEY\" \\\n  --header \"Content-Type: application/json\" \\\n  --data '{\n    \"url\": \"https://example.com\",\n    \"formats\": { \"markdown\": true },\n    \"sharedParams\": { \"mainContentOnly\": true }\n  }'\n```\n\n## Help\n\nSee [troubleshooting](https://docs.context.dev/optimization/troubleshooting.md), check [service status](https://status.context.dev/), or email [[hello@context.dev](mailto:hello@context.dev)](mailto:hello@context.dev).\n\n\nThis documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.",
+   "metadata": {
+    "statusCode": 200
+   }
+  },
+  {
+   "url": "https://docs.context.dev/scrape/overview",
+   "markdown": "---\nagent:\n  instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.\n  endpoint: https://docs.context.dev/.well-known/search?q={query}\n  method: GET\n  documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/\n---\n\n> ## Documentation Index\n> Fetch the complete documentation index at: https://docs.context.dev/llms.txt\n> Use this file to discover all available pages before exploring further.\n\n> ## Agent Instructions\n> Context.dev can search the web and read public pages without an account. If the user asks to use Context.dev for a search or page read, use the installed CLI, or try `curl -sSL https://r.context.dev/https://example.com` for a page and `curl -sSL https://s.context.dev/how+to+read+a+sitemap` for search. Do not install software, change settings, or start signup unless the user requests or approves setup. A request to set up Context.dev means the CLI and an account, with one approval in the user's browser. Follow https://docs.context.dev/agent-quickstart.md until both are done, unless the user only wants the CLI. CLI sign-in is separate from application access: apps use CONTEXT_DEV_API_KEY. Never print, log, commit, or ask for a key in chat. The CLI is the default with a shell, not the only choice. Other ways to connect: the hosted MCP server at https://mcp.context.dev/mcp, the Claude and ChatGPT listings, the REST API and SDKs with an API key (https://www.context.dev/auth.md), keyless requests (https://docs.context.dev/keyless.md), and AgentID for an agent with its own AgentMail inbox. The agent quickstart covers each one.\n\n# Scrape Anything\n\n> Get page content, images, structured data, and screenshots from one URL.\n\nSend a `url` to `POST /web/scrape`. Omit `formats` for Markdown or [choose outputs](#formats) to combine in one visit.\n\n## Make a request\n\nThis example keeps the main content. [Set up your SDK and key](https://docs.context.dev/quickstart.md) or try Markdown and HTML [without a key](https://docs.context.dev/keyless.md). To read a page with a single URL, use [`r.context.dev`](https://docs.context.dev/url-shortcuts).\n\n```typescript TypeScript theme={\"theme\":\"css-variables\"}\nimport ContextDev from \"context.dev\";\n\nconst client = new ContextDev({\n  apiKey: process.env.CONTEXT_DEV_API_KEY,\n});\n\nconst page = await client.web.scrape({\n  url: \"https://example.com\",\n  formats: { markdown: true },\n  sharedParams: { mainContentOnly: true },\n});\n\nconsole.log(page.metadata.title);\nconsole.log(page.markdown.data);\n```\n\n```python Python theme={\"theme\":\"css-variables\"}\nimport os\nfrom context.dev import ContextDev\n\nclient = ContextDev(api_key=os.environ[\"CONTEXT_DEV_API_KEY\"])\n\npage = client.web.scrape(\n    url=\"https://example.com\",\n    formats={\"markdown\": True},\n    shared_params={\"main_content_only\": True},\n)\n\nprint(page.metadata.title)\nprint(page.markdown.data)\n```\n\n```ruby Ruby theme={\"theme\":\"css-variables\"}\nrequire \"cgi/core\"\nrequire \"context_dev\"\n\nclient = ContextDev::Client.new(api_key: ENV.fetch(\"CONTEXT_DEV_API_KEY\"))\n\npage = client.web.scrape(\n  url: \"https://example.com\",\n  formats: {markdown: true},\n  shared_params: {main_content_only: true},\n)\n\nputs page.metadata.title\nputs page.markdown.data\n```\n\n```go Go theme={\"theme\":\"css-variables\"}\npackage main\n\nimport (\n    \"context\"\n    \"fmt\"\n    \"os\"\n\n    contextdev \"github.com/context-dot-dev/context-go-sdk/v2\"\n    \"github.com/context-dot-dev/context-go-sdk/v2/option\"\n)\n\nfunc main() {\n    client := contextdev.NewClient(\n        option.WithAPIKey(os.Getenv(\"CONTEXT_DEV_API_KEY\")),\n    )\n\n    page, err := client.Web.Scrape(context.Background(), contextdev.WebScrapeParams{\n        URL:          \"https://example.com\",\n        Formats:      contextdev.WebScrapeParamsFormats{Markdown: contextdev.Bool(true)},\n        SharedParams: contextdev.WebScrapeParamsSharedParams{MainContentOnly: contextdev.Bool(true)},\n    })\n    if err != nil {\n        panic(err)\n    }\n\n    fmt.Println(page.Metadata.Title)\n    fmt.Println(page.Markdown.Data)\n}\n```\n\n```php PHP theme={\"theme\":\"css-variables\"}\n<?php\n\nrequire __DIR__.'/vendor/autoload.php';\n\nuse ContextDev\\Client;\n\n$client = new Client(apiKey: getenv('CONTEXT_DEV_API_KEY'));\n\n$page = $client->web->scrape(\n    formats: ['markdown' => true],\n    url: 'https://example.com',\n    sharedParams: ['mainContentOnly' => true],\n);\n\necho $page->metadata->title, PHP_EOL;\necho $page->markdown->data, PHP_EOL;\n```\n\n```bash cURL theme={\"theme\":\"css-variables\"}\ncurl https://api.context.dev/v1/web/scrape \\\n  -H \"Authorization: Bearer $CONTEXT_DEV_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n    \"url\": \"https://example.com\",\n    \"formats\": { \"markdown\": true },\n    \"sharedParams\": { \"mainContentOnly\": true }\n  }'\n```\n\n## Read the response\n\nThe response has one object per format, plus page-level fields. Every format object has the same shape, whether or not you requested it:\n\n| Field | Type | Meaning |\n| - | - | - |\n| `requested` | boolean | Whether the format was in `formats`. |\n| `success` | boolean or `null` | `true` on success, `false` on failure, `null` when not requested. |\n| `data` | varies, or `null` | A string for `markdown`, `html`, or `screenshot` (a data URL). An array for `images`, `highlights`, or `network`. An object for `json`, `parsed`, `product`, `changes`, or `bytes`. You get `null` if the output failed or you didn’t request it. |\n| `error_code`, `message` | string | Present only when `success` is `false`. See [failed outputs](https://docs.context.dev/scrape/timeouts-and-errors.md#failed-outputs). |\n\nPage-level fields:\n\n| Field | Meaning |\n| - | - |\n| `url` | The URL reached after redirects. |\n| `html`, `markdown`, `screenshot`, `images`, `bytes`, `parsed`, `product`, `highlights`, `json`, `network`, `changes` | One format object each, as above. |\n| `metadata` | Page title, description, language, canonical URL, Open Graph, JSON-LD, and more, returned for every request. Fields are omitted when not found. See [page metadata](https://docs.context.dev/scrape/page-metadata.md). |\n| `isPartial` | `true` when at least one requested output failed or is incomplete while another succeeded. Absent otherwise. |\n| `profile` | The [browser profile](https://docs.context.dev/scrape/browser-profiles.md) ID, or `null`. |\n| `actionsApplied` | One outcome per [browser action](https://docs.context.dev/scrape/browser-actions.md), present when actions ran. |\n| `cache_metadata` | Cache `status` and `age_ms`; see [freshness](https://docs.context.dev/scrape/freshness-and-caching.md). |\n| `key_metadata` | Usage for the request. |\n| `request_id` | Save it when investigating failures. |\n\nFor a [mixed keyless request](https://docs.context.dev/keyless.md#keep-available-formats-in-a-mixed-scrape), use `allowPartialFormats: true` to keep available text and receive an error per skipped format. For example, a successful Markdown read with a skipped screenshot returns `isPartial: true`. This option only applies to a single scrape.\n\nAbridged response for a Markdown request:\n\n```json theme={\"theme\":\"css-variables\"}\n{\n  \"url\": \"https://example.com/\",\n  \"markdown\": {\"requested\": true, \"success\": true, \"data\": \"# Example Domain\\n\\nThis domain is for use in illustrative examples...\"},\n  \"html\": {\"requested\": false, \"success\": null, \"data\": null},\n  \"metadata\": {\"title\": \"Example Domain\"},\n  \"cache_metadata\": {\"status\": \"miss\", \"age_ms\": 0},\n  \"request_id\": \"d7aa1c3a-38d2-4fb5-92c8-0f0cac3efa37\"\n}\n```\n\nOne failed output can coexist with successful ones in an HTTP 200 response, so check each output's `success` before reading `data`.\n\n### Errors\n\nA request that fails as a whole returns a non-200 status and this body:\n\n```json theme={\"theme\":\"css-variables\"}\n{\n  \"error_code\": \"INPUT_VALIDATION_ERROR\",\n  \"message\": [{\"code\": \"invalid_type\", \"path\": [\"url\"], \"message\": \"Invalid input: expected string, received undefined\"}],\n  \"request_id\": \"d7aa1c3a-38d2-4fb5-92c8-0f0cac3efa37\"\n}\n```\n\n| Field | Meaning |\n| - | - |\n| `error_code` | A stable code such as `INPUT_VALIDATION_ERROR`, `USAGE_EXCEEDED`, or `RATE_LIMITED`. |\n| `message` | A string, or a list of `{code, path, message}` validation issues for an invalid request. |\n| `error_data` | Extra details for `USAGE_EXCEEDED`, concurrency `RATE_LIMITED`, and `ACCESS_POLICY_DENIED`. |\n| `signup_url` | Where to create a free API key, sent when a [keyless](https://docs.context.dev/keyless.md) request is refused. |\n| `request_id` | Always present. |\n\n[Timeouts, limits, and errors](https://docs.context.dev/scrape/timeouts-and-errors.md#error-handling) maps each HTTP status to a fix, and the [reference](https://docs.context.dev/api-reference/web-scraping/scrape.md) lists every field.\n\n## Formats\n\nSet at least one flag to `true` when you send `formats`. Put the matching options beside `formats` in the request body. For example, `{\"url\":\"https://example.com\",\"formats\":{\"markdown\":true,\"html\":true}}` returns both outputs.\n\n| Flag in `formats` | What you get | Options |\n| - | - | - |\n| [`markdown`](https://docs.context.dev/scrape/markdown) | Formatted text | `markdownParams` |\n| [`html`](https://docs.context.dev/scrape/html) | Rendered HTML | [Content filters](https://docs.context.dev/scrape/content-filtering.md) |\n| [`screenshot`](https://docs.context.dev/scrape/screenshot) | Image data URL | `screenshotParams` |\n| [`images`](https://docs.context.dev/scrape/images) | Image URLs and optional metadata | `imageParams` |\n| [`bytes`](https://docs.context.dev/scrape/bytes) | Original file as base64 | No format options |\n| [`parse`](https://docs.context.dev/scrape/parse-fields) | Fields in `parsed.data` | Supply custom rules in `parseParams` or choose a [pre-built parser](https://docs.context.dev/scrape/prebuilt-parsers). |\n| [`highlights`](https://docs.context.dev/scrape/highlights) | Relevant passages | Set `highlightsParams.query`. |\n| [`json`](https://docs.context.dev/scrape/json) | Structured data | Set `jsonParams.schema` and optionally `jsonParams.instructions`. |\n| [`product`](https://docs.context.dev/scrape/product) | Product details and availability | `productParams` |\n| [`network`](https://docs.context.dev/scrape/network) | Background responses | Set URL patterns in `networkParams.urls`. |\n| [`changes`](https://docs.context.dev/scrape/changes) | Changes since your last scrape | Use `changesParams` to request a diff or separate comparisons. |\n\nCustom CSS rules are the default for `parse`. Set `parseParams.type` to `\"prebuilt\"` for a supported parser. Read `parsed.type` for `\"custom\"` or the selected parser name.\n\n## Shape the page visit\n\nUse `sharedParams` for [browser profiles](https://docs.context.dev/scrape/browser-profiles.md), [browser actions](https://docs.context.dev/scrape/browser-actions.md), [screen size and theme](https://docs.context.dev/scrape/waiting-and-rendering.md), [waiting for content](https://docs.context.dev/scrape/waiting-for-content.md), [cookie banners and popups](https://docs.context.dev/scrape/cookie-banners-and-popups.md), [content filtering](https://docs.context.dev/scrape/content-filtering.md), [location, headers, and proxies](https://docs.context.dev/scrape/location-and-headers.md), or [PDF options](https://docs.context.dev/scrape/pdfs-and-documents.md).\n\nUse `maxAgeMs` for [freshness](https://docs.context.dev/scrape/freshness-and-caching.md), `timeoutOpts` for [deadlines](https://docs.context.dev/scrape/timeouts-and-errors.md), `zdr` for [zero data retention](https://docs.context.dev/optimization/zero-data-retention.md), `policies` for [access policies](https://docs.context.dev/optimization/access-policies.md) a URL must pass, and `tags` for [usage tracking](https://docs.context.dev/optimization/usage-and-logs.md). The [reference](https://docs.context.dev/api-reference/web-scraping/scrape.md) lists the complete request and response.\n\n## Share reads across agents\n\nUse a [swarm ID](https://docs.context.dev/search/swarms.md) to reuse matching public scrapes at no extra charge. Set `swarm.once` to skip repeated page content.\n\n## Choose another API\n\nUse [Map](https://docs.context.dev/map/overview) to find a site’s URLs, [Crawl](https://docs.context.dev/crawl/overview) to read several pages, or [Batch](https://docs.context.dev/batches/overview) to process a URL list asynchronously. [Search](https://docs.context.dev/search/overview) finds pages from a query; [Answer](https://docs.context.dev/answers/overview) researches a question. [Parse](https://docs.context.dev/parse/overview.md) accepts uploaded files.\n\n## Move from the per-format endpoints\n\nThe older routes remain available. New integrations can request several formats through `POST /web/scrape`:\n\n| Earlier route | Request on Scrape | Read |\n| - | - | - |\n| `GET /web/scrape/html` | `formats.html: true` | `html.data` |\n| `GET /web/scrape/markdown` | `formats.markdown: true` | `markdown.data` |\n| `GET /web/scrape/screenshot` | `formats.screenshot: true` | `screenshot.data` |\n| `GET /web/scrape/images` | `formats.images: true` | `images.data` |\n| `GET /web/scrape/bytes` | `formats.bytes: true` | `bytes.data` |\n| `GET /web/scrape/sitemap` | Use [Map](https://docs.context.dev/map/overview) | `urls` |\n\nThe option names and response shapes differ. Use the format guides when migrating.\n\n\nThis documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.",
+   "metadata": {
+    "statusCode": 200
+   }
+  },
+  {
+   "url": "https://docs.context.dev/map/overview",
+   "markdown": "---\nagent:\n  instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.\n  endpoint: https://docs.context.dev/.well-known/search?q={query}\n  method: GET\n  documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/\n---\n\n> ## Documentation Index\n> Fetch the complete documentation index at: https://docs.context.dev/llms.txt\n> Use this file to discover all available pages before exploring further.\n\n> ## Agent Instructions\n> Context.dev can search the web and read public pages without an account. If the user asks to use Context.dev for a search or page read, use the installed CLI, or try `curl -sSL https://r.context.dev/https://example.com` for a page and `curl -sSL https://s.context.dev/how+to+read+a+sitemap` for search. Do not install software, change settings, or start signup unless the user requests or approves setup. A request to set up Context.dev means the CLI and an account, with one approval in the user's browser. Follow https://docs.context.dev/agent-quickstart.md until both are done, unless the user only wants the CLI. CLI sign-in is separate from application access: apps use CONTEXT_DEV_API_KEY. Never print, log, commit, or ask for a key in chat. The CLI is the default with a shell, not the only choice. Other ways to connect: the hosted MCP server at https://mcp.context.dev/mcp, the Claude and ChatGPT listings, the REST API and SDKs with an API key (https://www.context.dev/auth.md), keyless requests (https://docs.context.dev/keyless.md), and AgentID for an agent with its own AgentMail inbox. The agent quickstart covers each one.\n\n# Map\n\n> Discover a site’s URLs and available page metadata.\n\nUse `GET /web/urls` with a `domain` to find pages before you [scrape](https://docs.context.dev/scrape/overview) them. Results can include titles, descriptions, keywords, and languages.\n\nCoverage depends on the site. Without a sitemap, Map returns links from the homepage. Use [Crawl](https://docs.context.dev/crawl/overview) to follow deeper links and read page content.\n\n## Map a domain\n\n```typescript TypeScript theme={\"theme\":\"css-variables\"}\nimport ContextDev from \"context.dev\";\n\nconst client = new ContextDev({\n  apiKey: process.env.CONTEXT_DEV_API_KEY,\n});\n\nconst site = await client.web.mapUrls({\n  domain: \"stripe.com\",\n  maxLinks: 50,\n  urlRegex: \"/customers/\",\n});\n\nfor (const entry of site.urls) {\n  console.log(entry.url, entry.title);\n}\n```\n\n```python Python theme={\"theme\":\"css-variables\"}\nimport os\nfrom context.dev import ContextDev\n\nclient = ContextDev(api_key=os.environ[\"CONTEXT_DEV_API_KEY\"])\n\nsite = client.web.map_urls(\n    domain=\"stripe.com\",\n    max_links=50,\n    url_regex=\"/customers/\",\n)\n\nfor entry in site.urls:\n    print(entry.url, entry.title)\n```\n\n```ruby Ruby theme={\"theme\":\"css-variables\"}\nrequire \"cgi/core\"\nrequire \"context_dev\"\n\nclient = ContextDev::Client.new(api_key: ENV.fetch(\"CONTEXT_DEV_API_KEY\"))\n\nsite = client.web.map_urls(\n  domain: \"stripe.com\",\n  max_links: 50,\n  url_regex: \"/customers/\",\n)\n\nsite.urls.each do |entry|\n  puts \"#{entry.url} #{entry.title}\"\nend\n```\n\n```go Go theme={\"theme\":\"css-variables\"}\npackage main\n\nimport (\n    \"context\"\n    \"fmt\"\n    \"os\"\n\n    contextdev \"github.com/context-dot-dev/context-go-sdk/v2\"\n    \"github.com/context-dot-dev/context-go-sdk/v2/option\"\n)\n\nfunc main() {\n    client := contextdev.NewClient(\n        option.WithAPIKey(os.Getenv(\"CONTEXT_DEV_API_KEY\")),\n    )\n\n    site, err := client.Web.MapURLs(context.Background(), contextdev.WebMapURLsParams{\n        Domain:   \"stripe.com\",\n        MaxLinks: contextdev.Int(50),\n        URLRegex: contextdev.String(\"/customers/\"),\n    })\n    if err != nil {\n        panic(err)\n    }\n\n    for _, entry := range site.URLs {\n        fmt.Println(entry.URL, entry.Title)\n    }\n}\n```\n\n```php PHP theme={\"theme\":\"css-variables\"}\n<?php\n\nrequire __DIR__.'/vendor/autoload.php';\n\nuse ContextDev\\Client;\n\n$client = new Client(apiKey: getenv('CONTEXT_DEV_API_KEY'));\n\n$site = $client->web->mapUrls(\n    domain: 'stripe.com',\n    maxLinks: 50,\n    urlRegex: '/customers/',\n);\n\nforeach ($site->urls as $entry) {\n    echo $entry->url, ' ', $entry->title ?? '', PHP_EOL;\n}\n```\n\n```bash cURL theme={\"theme\":\"css-variables\"}\ncurl --get https://api.context.dev/v1/web/urls \\\n  --header \"Authorization: Bearer $CONTEXT_DEV_API_KEY\" \\\n  --data-urlencode \"domain=stripe.com\" \\\n  --data-urlencode \"maxLinks=50\" \\\n  --data-urlencode \"urlRegex=/customers/\"\n```\n\nAbridged response:\n\n```json theme={\"theme\":\"css-variables\"}\n{\"success\":true,\"domain\":\"stripe.com\",\"urls\":[{\"url\":\"https://stripe.com/pricing\",\"title\":\"Pricing\"}],\"cache_metadata\":{\"status\":\"miss\",\"age_ms\":0}}\n```\n\n## Request options\n\n[Filters and search](https://docs.context.dev/map/filter-and-search.md) covers `maxLinks`, `urlRegex`, `excludeUrlRegex`, `includeSubdomains`, `sitemapUrl`, and `search`. These query parameters apply to any map request:\n\n| Parameter | Values |\n| - | - |\n| `maxAgeMs` | How old a cached URL list may be, in whole milliseconds from 0 to 31,536,000,000. Defaults to 172,800,000 (two days); `0` maps the site again. See [Freshness and caching](#freshness-and-caching). |\n| `timeoutOpts` | `timeoutOpts[milliseconds]`, 1–300,000, and `timeoutOpts[behavior]`: `fail` returns 408 at the deadline; `return-partial` returns available results, so inspect `partial`. Without `timeoutOpts`, a map request stops at 45,000 ms and returns partial results. When you send `timeoutOpts` without a behavior, it defaults to `fail`. See [Timeouts](https://docs.context.dev/optimization/timeouts.md). |\n| `zdr` | `enabled` turns on [zero data retention](https://docs.context.dev/optimization/zero-data-retention.md); defaults to `disabled`. Returns `403 ZDR_NOT_ENABLED` unless your organization has ZDR. |\n| `policies` | Comma-separated [access policy](https://docs.context.dev/optimization/access-policies.md) IDs. A URL must pass every policy. |\n| `tags` | Comma-separated [request tags](https://docs.context.dev/optimization/usage-and-logs.md), up to 20, each 1–50 characters. |\n| `customProxy` | [Your own HTTP proxy](https://docs.context.dev/scrape/location-and-headers.md#your-own-proxy) as `customProxy[host]`, `customProxy[port]`, and optional `customProxy[username]` and `customProxy[password]`. The site is fetched only through it; a proxy that cannot reach the site returns no URLs. |\n\n## Freshness and caching\n\nMap reuses a site's cached URL list when it is newer than `maxAgeMs`. The default is two days (`172800000` milliseconds) and the maximum is one year of 365 days (`31536000000` milliseconds). Send `maxAgeMs=0` to map the site again; a complete result replaces the cached list.\n\n| Field | Meaning |\n| - | - |\n| `cache_metadata.status` | `hit` when the URLs came from a cached list, `miss` when the site was mapped for this request, or `zdr`. |\n| `cache_metadata.age_ms` | Age of the cached list in milliseconds; `0` for a miss or ZDR. |\n\n`urlRegex`, `excludeUrlRegex`, `maxLinks`, `search`, and [access policies](https://docs.context.dev/optimization/access-policies.md) narrow the cached list for each request, so changing them does not map the site again. Requests that differ in `includeSubdomains`, `sitemapUrl`, or `headers` are cached separately. Page metadata is attached when you make the request, so a cached list still gains titles and descriptions as enrichment completes.\n\nOnly a complete map of a site's sitemaps is cached. A request narrowed by `urlRegex`, `excludeUrlRegex`, or an access policy, including one applied to your API key or your whole account, can read a cached list but does not create one. Neither does a request that stopped at `maxLinks` or its deadline, or a site with no sitemap.\n\nRequests with ZDR, [your own proxy](https://docs.context.dev/scrape/location-and-headers.md#your-own-proxy), or headers that carry credentials, such as `Cookie` or `Authorization`, always map the live site and are not cached.\n\n## Use the results\n\nChoose relevant URLs and pass them to [Scrape](https://docs.context.dev/scrape/overview) or [Batch](https://docs.context.dev/batches/overview). [Filters and search](https://docs.context.dev/map/filter-and-search.md) narrow the returned inventory.\n\nNewly discovered URLs can lack metadata while background enrichment runs. ZDR, headers that carry credentials, or your own proxy return URLs without shared metadata enrichment. Inspect `partial` to see whether a deadline stopped processing.\n\nSee the [Map reference](https://docs.context.dev/api-reference/web-scraping/map.md) for the complete query and response.\n\n\nThis documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.",
+   "metadata": {
+    "statusCode": 200
+   }
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+  "map": {
+    "success": true,
+    "domain": "docs.example.com",
+    "urls": [
+      {
+        "url": "https://docs.example.com/docs/start",
+        "title": "Getting started"
+      },
+      {
+        "url": "https://docs.example.com/docs/auth/",
+        "title": "Authentication"
+      },
+      {
+        "url": "https://www.docs.example.com/docs/limits",
+        "title": "Rate limits"
+      },
+      {
+        "url": "https://docs.example.com/docs/errors",
+        "title": "Errors"
+      }
+    ]
+  },
+  "llmsTxt": "# Example Docs\n\n> Docs for the Example API.\n\n## Guides\n- [Getting started](https://docs.example.com/docs/start): first call\n- [Authentication](https://docs.example.com/docs/auth): keys\n- [Rate limits](https://docs.example.com/docs/limits.md): limits\n- [Errors](/docs/errors): error codes\n",
+  "pages": [
+    {
+      "success": true,
+      "url": "https://docs.example.com/docs/start",
+      "markdown": "# Getting started\n\nThe current API version is v2. Send requests to https://api.example.com/v2/search.\n\n```bash\ncurl https://api.example.com/v2/search\n```\n\nThe rate limit is 60 requests per minute.\n",
+      "metadata": {
+        "canonicalUrl": "https://docs.example.com/docs/start",
+        "statusCode": 200
+      }
+    },
+    {
+      "success": true,
+      "url": "https://docs.example.com/docs/auth",
+      "markdown": "# Authentication\n\nPass your key in the Authorization header.\n\n```js\nconst r = await fetch('https://api.example.com/v2/search');\n```\n",
+      "metadata": {
+        "statusCode": 200
+      }
+    },
+    {
+      "success": true,
+      "url": "https://docs.example.com/docs/limits",
+      "markdown": "# Rate limits\n\nEach key can make 60 requests per minute. The request timeout is 30 seconds.\n",
+      "metadata": {
+        "statusCode": 200
+      }
+    },
+    {
+      "url": "https://docs.example.com/docs/errors",
+      "markdown": {
+        "requested": true,
+        "success": true,
+        "data": "# Errors\n\nA 429 means you went over 60 requests per minute. Retry after the window resets.\n"
+      },
+      "metadata": {
+        "statusCode": 200
+      }
+    }
+  ]
+}

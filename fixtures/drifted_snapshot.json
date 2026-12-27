@@ -1,0 +1,39 @@
+{
+  "map": {
+    "success": true,
+    "domain": "docs.example.com",
+    "urls": [
+      {
+        "url": "https://docs.example.com/docs/start"
+      },
+      {
+        "url": "https://docs.example.com/docs/auth"
+      },
+      {
+        "url": "https://docs.example.com/docs/limits"
+      },
+      {
+        "url": "https://docs.example.com/docs/webhooks"
+      },
+      {
+        "url": "https://docs.example.com/docs/errors",
+        "statusCode": 404
+      }
+    ]
+  },
+  "llmsTxt": "# Example Docs\n\n- [Getting started](https://docs.example.com/docs/start)\n- [Authentication](https://docs.example.com/docs/auth/)\n- [Rate limits](https://docs.example.com/docs/limits)\n- [Errors](https://docs.example.com/docs/errors)\n- [Legacy](https://docs.example.com/docs/legacy)\n",
+  "pages": [
+    {
+      "url": "https://docs.example.com/docs/start",
+      "markdown": "# Getting started\n\nThe current API version is v2. Version v1 is deprecated.\n\n```bash\ncurl https://api.example.com/v1/search --legacy-auth\n```\n\nThe rate limit is 60 requests per minute.\n"
+    },
+    {
+      "url": "https://docs.example.com/docs/limits",
+      "markdown": "# Rate limits\n\nEach key can make 100 requests per minute. The request timeout is 10 seconds.\n"
+    },
+    {
+      "url": "https://docs.example.com/docs/auth",
+      "markdown": "# Authentication\n\nThe request timeout is 30 seconds.\n\n```js\nclient.v1.search() // calls /v1/search\n```\n"
+    }
+  ]
+}
