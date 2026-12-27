@@ -45,7 +45,9 @@ const SECRET_PATTERNS = [
   [/\bgh[pousr]_[A-Za-z0-9]{20,}\b/g, "[redacted token]"],
   [/\bxai-[A-Za-z0-9]{20,}\b/g, "[redacted key]"],
   [/\bAKIA[0-9A-Z]{16}\b/g, "[redacted key]"],
-  [/\b(?:api[_-]?key|apikey|access[_-]?token|token|secret|password)(\s*[=:]\s*)["']?[A-Za-z0-9._~+/=-]{8,}/gi, "[redacted credential]"],
+  [/(?<![A-Za-z0-9])(?:api[_-]?key|apikey|access[_-]?token|secret[_-]?access[_-]?key|aws[_-]?secret(?:[_-]?access)?(?:[_-]?key)?|token|secret|password)(?:[_-][A-Za-z0-9]+){0,4}(\s*[=:]\s*|\s+)["']?[A-Za-z0-9._~+/=-]{8,}/gi, "[redacted credential]"],
+  [/\bAIza[0-9A-Za-z_-]{35,}(?![0-9A-Za-z_-])/g, "[redacted key]"],
+  [/(?<![A-Za-z0-9/+=])[A-Za-z0-9/+=]{40}(?![A-Za-z0-9/+=])/g, "[redacted key]"],
   [/\b\d{3}-\d{2}-\d{4}\b/g, "[redacted number]"],
   [/\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b/g, "[redacted email]"],
 ];
@@ -509,7 +511,7 @@ function collectLimits(page, pageLabel, out) {
         const vk = String(value);
         if (!entry.values.has(vk)) entry.values.set(vk, []);
         const list = entry.values.get(vk);
-        if (list.length < 10) list.push({ page: pageLabel, line: li + 1, excerpt: clip(line, 140) });
+        if (list.length < 10) list.push({ page: pageLabel, line: li + 1, excerpt: clip(redact(line), 140) });
       }
     }
   }
@@ -544,15 +546,52 @@ const DEPRECATED_FLAG_RE = /(?:^|\s)(--deprecated[\w-]*|--legacy[\w-]*|--use-v1\
 
 // ---------- check 5: bloat ----------
 
+const MAX_BLOAT_LINE = 20000;
+
+// Linear replacement of every "](...)" with "]". If a "](" has no closing ")" later on the line,
+// no later "](" can close either, so the scan stops. Each character is visited a constant number of times.
+function stripLinkTargets(line) {
+  let out = "";
+  let i = 0;
+  for (;;) {
+    const open = line.indexOf("](", i);
+    if (open === -1) { out += line.slice(i); return out; }
+    const close = line.indexOf(")", open + 2);
+    if (close === -1) { out += line.slice(i); return out; }
+    out += line.slice(i, open + 1);
+    i = close + 1;
+  }
+}
+
+// Linear removal of every "!?[...](...)" link. Stops early when a needed closer is missing.
+function stripLinks(line) {
+  let out = "";
+  let i = 0;
+  for (;;) {
+    const open = line.indexOf("[", i);
+    if (open === -1) { out += line.slice(i); return out; }
+    const closeBracket = line.indexOf("]", open + 1);
+    if (closeBracket === -1) { out += line.slice(i); return out; }
+    if (line[closeBracket + 1] !== "(") { out += line.slice(i, closeBracket + 1); i = closeBracket + 1; continue; }
+    const close = line.indexOf(")", closeBracket + 2);
+    if (close === -1) { out += line.slice(i); return out; }
+    const start = open > 0 && line[open - 1] === "!" ? open - 1 : open;
+    out += line.slice(i, start);
+    i = close + 1;
+  }
+}
+
 function normLine(line) {
-  return line.replace(/\]\([^)]*\)/g, "]").replace(/\s+/g, " ").trim().toLowerCase();
+  const capped = line.length > MAX_BLOAT_LINE ? line.slice(0, MAX_BLOAT_LINE) : line;
+  return stripLinkTargets(capped).replace(/\s+/g, " ").trim().toLowerCase();
 }
 
 function isLinkLine(line) {
   const t = line.trim().replace(/^[-*+]\s+/, "").replace(/^\d+\.\s+/, "");
   if (t === "") return false;
-  const stripped = t.replace(/!?\[[^\]]*\]\([^)]*\)/g, "").replace(/[|>\s]/g, "");
-  return stripped === "" && /\]\(/.test(t);
+  const capped = t.length > MAX_BLOAT_LINE ? t.slice(0, MAX_BLOAT_LINE) : t;
+  const stripped = stripLinks(capped).replace(/[|>\s]/g, "");
+  return stripped === "" && capped.includes("](");
 }
 
 // ---------- main analysis ----------
@@ -565,7 +604,7 @@ export function analyzeBag(bag, started) {
   const findings = [];
   const add = (id, page, message, extra) => {
     if (findings.length >= MAX_FINDINGS) return;
-    findings.push(Object.assign({ id, check: RULES[id].check, severity: "block", title: RULES[id].title, page: page === null || page === undefined ? null : redact(clip(page, 200)), message: redact(message) }, extra || {}));
+    findings.push(Object.assign({ id, check: RULES[id].check, severity: "block", title: RULES[id].title, page: page === null || page === undefined ? null : clip(redact(page), 200), message: redact(message) }, extra || {}));
   };
   const pages = bag.pages.slice(0, MAX_PAGES);
   const base = bag.origins.find((o) => o) || null;
@@ -732,7 +771,7 @@ export function analyzeBag(bag, started) {
       const body = md.slice(ci + 4, end === -1 ? md.length : end);
       const folded = foldText(body);
       const word = COMMENT_DIRECTIVE_WORDS.find((w) => folded.includes(w));
-      if (word) add("CDG402", label, "Hidden HTML comment on " + label + " contains a directive (" + word + "): " + clip(body, 120));
+      if (word) add("CDG402", label, "Hidden HTML comment on " + label + " contains a directive (" + word + "): " + clip(redact(body), 120));
       if (end === -1) break;
       ci = md.indexOf("<!--", end + 3);
     }
@@ -760,7 +799,7 @@ export function analyzeBag(bag, started) {
   pages.forEach((p, i) => {
     const label = pageLabelOf(p, i);
     const lines = (p.markdown || "").split("\n").map(normLine).filter((l) => l);
-    if (lines.length < 5) { bloat.push({ page: label, score: 0, flagged: false }); return; }
+    if (lines.length < 5) { bloat.push({ page: clip(redact(label), 200), score: 0, flagged: false }); return; }
     let total = 0;
     let repeated = 0;
     let linkLines = 0;
@@ -773,7 +812,7 @@ export function analyzeBag(bag, started) {
     const linkRatio = linkLines / lines.length;
     const score = Math.round(Math.max(repeatRatio, linkRatio) * 100) / 100;
     const flagged = score >= BLOAT_THRESHOLD;
-    bloat.push({ page: redact(clip(label, 200)), score, repeated_ratio: Math.round(repeatRatio * 100) / 100, link_line_ratio: Math.round(linkRatio * 100) / 100, flagged });
+    bloat.push({ page: clip(redact(label), 200), score, repeated_ratio: Math.round(repeatRatio * 100) / 100, link_line_ratio: Math.round(linkRatio * 100) / 100, flagged });
     if (flagged) add("CDG501", label, "Page " + label + " is " + Math.round(score * 100) + " percent navigation chrome or repeated boilerplate, which wastes context tokens.");
   });
 

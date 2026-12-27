@@ -53,13 +53,28 @@ export function hasUnsafeChars(text) {
   return false;
 }
 
+// Output only: characters that can forge, break, or visually reorder a printed report line.
+// Input validation (isUnsafeCode) is unchanged, so LF stays legal in markdown and hidden
+// characters are still detected by the hidden text check.
+export function isOutputUnsafeCode(c) {
+  if (c < 0x20) return true; // includes TAB, LF, CR
+  if (c >= 0x7f && c <= 0x9f) return true;
+  if (c === 0x00ad || c === 0x061c) return true;
+  if (c >= 0x200b && c <= 0x200f) return true;
+  if (c === 0x2028 || c === 0x2029) return true;
+  if (c >= 0x202a && c <= 0x202e) return true;
+  if (c >= 0x2060 && c <= 0x206f) return true;
+  if (c === 0xfeff) return true;
+  return false;
+}
+
 // Make any text safe to print on a terminal or in JSON output.
 export function clean(value) {
   const text = String(value ?? "");
   let out = "";
   for (let i = 0; i < text.length; i++) {
     const c = text.charCodeAt(i);
-    if (isUnsafeCode(c)) {
+    if (isOutputUnsafeCode(c)) {
       out += "\\u" + c.toString(16).padStart(4, "0");
       continue;
     }
