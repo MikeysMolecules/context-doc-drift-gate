@@ -36,6 +36,14 @@
   .note { font-size: 13px; color: #4a5570; }
   table { width: 100%; border-collapse: collapse; font-size: 13px; }
   td, th { text-align: left; padding: 4px 6px; border-bottom: 1px solid #e3e8f3; overflow-wrap: anywhere; }
+  #bloat { table-layout: fixed; }
+  #bloat td:first-child, #bloat th:first-child { width: auto; overflow-wrap: anywhere; word-break: break-word; }
+  #bloat td.num, #bloat th.num { white-space: nowrap; overflow-wrap: normal; word-break: normal; width: 5.2em; text-align: right; }
+  .card-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+  .card-head h2 { margin: 0; }
+  .card-actions { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-left: auto; }
+  .card-actions button { font-size: 13px; padding: 5px 9px; }
+  .copy-status { font-size: 12px; color: #4a5570; min-height: 1em; }
   textarea { min-height: 260px; }
   @media (max-width: 820px) { main { padding: 12px; } header { padding: 18px 16px; } }
 </style>
@@ -54,7 +62,14 @@
     <p class="note">Accepts a Context.dev map response, a scrape response, a batch of pages, or a combined bundle with map, pages, and llmsTxt.</p>
   </section>
   <section>
-    <h2>2. Snapshot summary</h2>
+    <div class="card-head">
+      <h2>2. Snapshot summary</h2>
+      <div class="card-actions">
+        <button type="button" id="copyImage">Copy Image</button>
+        <button type="button" id="copyLink">Copy Direct Link</button>
+        <span class="copy-status" id="copyStatus" role="status" aria-live="polite"></span>
+      </div>
+    </div>
     <div class="card" id="card"><p class="verdict">No check yet</p><p class="note">Choose a sample or paste JSON, then select Check docs.</p></div>
     <h2 style="margin-top:16px">Checks</h2>
     <ul id="checks"></ul>
@@ -1270,8 +1285,8 @@ function listChecks() {
     });
     if (!result.findings.length) fl.appendChild(el("li", "None."));
     result.findings.forEach(function (f) { fl.appendChild(el("li", f.id + " " + f.message)); });
-    var head = el("tr"); head.appendChild(el("th", "Page")); head.appendChild(el("th", "Score")); head.appendChild(el("th", "Flagged")); bt.appendChild(head);
-    (result.bloat || []).forEach(function (b) { var tr = el("tr"); tr.appendChild(el("td", b.page)); tr.appendChild(el("td", Math.round(b.score * 100) + "%")); tr.appendChild(el("td", b.flagged ? "yes" : "no")); bt.appendChild(tr); });
+    var head = el("tr"); head.appendChild(el("th", "Page")); head.appendChild(el("th", "Score", "num")); head.appendChild(el("th", "Flagged", "num")); bt.appendChild(head);
+    (result.bloat || []).forEach(function (b) { var tr = el("tr"); tr.appendChild(el("td", b.page)); tr.appendChild(el("td", Math.round(b.score * 100) + "%", "num")); tr.appendChild(el("td", b.flagged ? "yes" : "no", "num")); bt.appendChild(tr); });
   }
   function run() {
     var result;
@@ -1287,6 +1302,140 @@ function listChecks() {
     box.appendChild(b);
   });
   document.getElementById("run").addEventListener("click", run);
+
+  // Snapshot card buttons: offline only, no external calls.
+  function setStatus(text) { document.getElementById("copyStatus").textContent = text; }
+  function fallbackCopyText(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "readonly");
+    ta.style.position = "fixed";
+    ta.style.left = "-9999px";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function directLink() {
+    return String(location.href).split("#")[0] + "#snapshot";
+  }
+  function copyLink() {
+    var link = directLink();
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(link).then(function () { setStatus("Link copied"); }, function () {
+        setStatus(fallbackCopyText(link) ? "Link copied" : "Copy failed. Link: " + link);
+      });
+    } else {
+      setStatus(fallbackCopyText(link) ? "Link copied" : "Copy failed. Link: " + link);
+    }
+  }
+  function wrapText(ctx, text, maxWidth) {
+    var lines = [];
+    var words = String(text).split(/\s+/);
+    var cur = "";
+    for (var i = 0; i < words.length; i++) {
+      var w = words[i];
+      while (ctx.measureText(w).width > maxWidth && w.length > 1) {
+        var cut = w.length;
+        while (cut > 1 && ctx.measureText(w.slice(0, cut)).width > maxWidth) cut--;
+        if (cur) { lines.push(cur); cur = ""; }
+        lines.push(w.slice(0, cut));
+        w = w.slice(cut);
+      }
+      var next = cur ? cur + " " + w : w;
+      if (ctx.measureText(next).width > maxWidth && cur) { lines.push(cur); cur = w; }
+      else cur = next;
+    }
+    if (cur) lines.push(cur);
+    return lines;
+  }
+  function cardLines() {
+    var card = document.getElementById("card");
+    var out = [];
+    var verdict = card.querySelector(".verdict");
+    if (verdict) out.push({ text: verdict.textContent, bold: true, size: 20 });
+    var ps = card.querySelectorAll("p");
+    for (var i = 0; i < ps.length; i++) if (!ps[i].classList.contains("verdict")) out.push({ text: ps[i].textContent, bold: false, size: 14 });
+    var stats = card.querySelectorAll(".stat");
+    if (stats.length) {
+      var parts = [];
+      for (var j = 0; j < stats.length; j++) parts.push(stats[j].querySelector("b").textContent + " " + stats[j].querySelector("span").textContent);
+      out.push({ text: parts.join("    "), bold: false, size: 14 });
+    }
+    var checks = document.querySelectorAll("#checks li");
+    if (checks.length) {
+      out.push({ text: "Checks", bold: true, size: 15 });
+      for (var k = 0; k < checks.length; k++) out.push({ text: checks[k].textContent, bold: false, size: 13 });
+    }
+    return out;
+  }
+  function renderCardCanvas() {
+    var card = document.getElementById("card");
+    var width = Math.max(360, Math.round(card.getBoundingClientRect().width));
+    var scale = 2;
+    var pad = 16;
+    var measure = document.createElement("canvas").getContext("2d");
+    var laid = [];
+    var height = pad;
+    cardLines().forEach(function (it) {
+      measure.font = (it.bold ? "700 " : "400 ") + it.size + "px system-ui, sans-serif";
+      var lines = wrapText(measure, it.text, width - pad * 2);
+      laid.push({ it: it, lines: lines });
+      height += lines.length * Math.round(it.size * 1.4) + 6;
+    });
+    height += pad;
+    var canvas = document.createElement("canvas");
+    canvas.width = width * scale;
+    canvas.height = height * scale;
+    var ctx = canvas.getContext("2d");
+    ctx.scale(scale, scale);
+    var cs = getComputedStyle(card);
+    ctx.fillStyle = cs.backgroundColor || "#f8faff";
+    ctx.fillRect(0, 0, width, height);
+    ctx.strokeStyle = cs.borderTopColor || "#c9d1e3";
+    ctx.lineWidth = 2;
+    ctx.strokeRect(1, 1, width - 2, height - 2);
+    var y = pad;
+    ctx.fillStyle = "#14213d";
+    laid.forEach(function (row) {
+      ctx.font = (row.it.bold ? "700 " : "400 ") + row.it.size + "px system-ui, sans-serif";
+      var lh = Math.round(row.it.size * 1.4);
+      row.lines.forEach(function (line) { y += lh; ctx.fillText(line, pad, y - Math.round(lh * 0.25)); });
+      y += 6;
+    });
+    return canvas;
+  }
+  function downloadCanvas(canvas) {
+    try {
+      var a = document.createElement("a");
+      a.href = canvas.toDataURL("image/png");
+      a.download = "context-doc-drift-snapshot.png";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setStatus("Clipboard image copy unavailable. Image saved as a download instead.");
+    } catch (e) {
+      setStatus("Image copy is not available in this browser.");
+    }
+  }
+  function copyImage() {
+    var canvas;
+    try { canvas = renderCardCanvas(); } catch (e) { setStatus("Image copy failed."); return; }
+    if (!canvas.toBlob || !navigator.clipboard || !navigator.clipboard.write || typeof ClipboardItem === "undefined") { downloadCanvas(canvas); return; }
+    canvas.toBlob(function (blob) {
+      if (!blob) { downloadCanvas(canvas); return; }
+      try {
+        navigator.clipboard.write([new ClipboardItem({ "image/png": blob })]).then(
+          function () { setStatus("Image copied"); },
+          function () { downloadCanvas(canvas); }
+        );
+      } catch (e) { downloadCanvas(canvas); }
+    }, "image/png");
+  }
+  document.getElementById("copyImage").addEventListener("click", copyImage);
+  document.getElementById("copyLink").addEventListener("click", copyLink);
   window.contextDocDriftEvaluate = function (text) { return checkText(text); };
   input.value = JSON.stringify(SAMPLES.drifted, null, 2);
   run();
