@@ -70,3 +70,7 @@ The tool fails closed. It rejects input over 2 MB, JSON nested deeper than 64 le
 ~~~bash
 npm test
 ~~~
+
+## GitHub Actions example
+
+examples/github-actions-context-drift-gate.yml is a copyable workflow. Copy it to .github/workflows/context-doc-drift-gate.yml in a repository that keeps saved Context.dev snapshots in a snapshots/ folder and this tool in tools/context-doc-drift-gate. On each pull request or push to main that changes those folders, it runs the offline checker on the saved snapshots. The job passes on exit code 0 and fails on exit code 2 (findings) or exit code 1 (rejected input). It uses read only permissions, actions pinned to a commit, and no secrets.
